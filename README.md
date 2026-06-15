@@ -83,6 +83,18 @@ installers, wrap the PyInstaller output with:
 - Windows: Inno Setup or WiX Toolset
 - Linux: AppImage, Flatpak, or distro packages
 
+## GitHub Actions Builds
+
+The repository includes manual workflows for friend-friendly CLI builds:
+
+- `Build Windows CLI` creates `adif-csv-windows-cli`
+- `Build macOS CLI` creates `adif-csv-macos-cli`
+- `Build Linux CLI` creates `adif-csv-linux-cli`
+
+In GitHub, open the **Actions** tab, choose the target platform workflow, click
+**Run workflow**, and download the artifact when it finishes. Tag pushes such as
+`v0.1.0` also trigger these workflows.
+
 ## CSV Columns
 
 Column names are ADIF field names such as `CALL`, `QSO_DATE`, `TIME_ON`, `BAND`,
