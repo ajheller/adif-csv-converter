@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adif-csv-converter"
+version = "0.1.0"
+description = "Convert ham radio ADIF logs to and from spreadsheet-friendly CSV."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "ADIF CSV Converter contributors" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6"]
+test = ["pytest>=8"]
+
+[project.scripts]
+adif-csv = "adif_csv_converter.cli:main"
+
+[project.gui-scripts]
+adif-csv-converter = "adif_csv_converter.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["adif_csv_converter*"]

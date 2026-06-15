@@ -1,0 +1,6208 @@
+QRZLogbook download for n6imy
+    Date: Mon Jun  8 01:35:56 2026
+    Bookid: 200394
+    Records: 129
+    <ADIF_VER:5>3.1.1
+    <PROGRAMID:10>QRZLogbook
+    <PROGRAMVERSION:3>2.0
+    <eoh>
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>7
+<gridsquare:4>EM55
+<cont:2>NA
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-15
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>21.0753
+<time_off:4>0044
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<qth:7>Memphis
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<band_rx:3>15m
+<call:6>KE4GPS
+<distance:4>2907
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<station_callsign:5>N6IMY
+<band:3>15m
+<cnty:9>TN,Shelby
+<state:2>TN
+<freq:7>21.0753
+<qrzcom_qso_upload_status:1>Y
+<rst_rcvd:3>-08
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:13>Mark L Farrar
+<my_cq_zone:1>3
+<app_qrzlog_logid:10>1461763543
+<lat:11>N035 01.025
+<lon:11>W089 50.575
+<time_on:4>0043
+<qsl_sent:1>N
+<eor>
+
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>0047
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>21.0753
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<rst_sent:3>-07
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM55
+<cont:2>NA
+<my_country:13>United States
+<name:21>JOSEPH C MCINTIRE, JR
+<my_cq_zone:1>3
+<rst_rcvd:3>-01
+<qrzcom_qso_download_status:1>Y
+<time_on:4>0046
+<qsl_sent:1>N
+<lat:11>N035 14.056
+<app_qrzlog_logid:10>1461763544
+<lon:11>W089 50.205
+<qrzcom_qso_upload_status:1>Y
+<cnty:9>TN,Shelby
+<freq:7>21.0753
+<state:2>TN
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>15m
+<station_callsign:5>N6IMY
+<qth:26>6793 Dawnhill Rd. Bartlett
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:3>15m
+<call:5>AB3JN
+<distance:4>2901
+<eor>
+
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM78
+<cont:2>NA
+<my_lat:11>N037 32.542
+<rst_sent:3>-16
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<time_off:4>0049
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>21.0753
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<my_itu_zone:1>6
+<qth:11>Sellersburg
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:3>15m
+<call:5>W9WWI
+<distance:4>3186
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>15m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:8>IN,Clark
+<freq:7>21.0753
+<state:2>IN
+<email:14>n9dpr@arrl.net
+<my_country:13>United States
+<name:31>CLARK COUNTY AMATEUR RADIO CLUB
+<qsl_via:43>CCARC P.O.Box 201 Sellersburg Indiana 47172
+<my_cq_zone:1>3
+<rst_rcvd:3>-05
+<qrzcom_qso_download_status:1>Y
+<time_on:4>0048
+<qsl_sent:1>N
+<app_qrzlog_logid:10>1461763545
+<lat:11>N038 18.167
+<lon:11>W085 44.000
+<eor>
+
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<band:3>15m
+<station_callsign:5>N6IMY
+<my_itu_zone:1>6
+<qth:7>Phoenix
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<band_rx:3>15m
+<distance:4>1021
+<call:5>K2BAG
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:12>John Baggott
+<rst_rcvd:3>-10
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0055
+<app_qrzlog_logid:10>1461763546
+<lat:11>N033 38.700
+<lon:11>W112 02.600
+<qrzcom_qso_upload_status:1>Y
+<cnty:11>AZ,Maricopa
+<freq:7>21.0753
+<state:2>AZ
+<email:17>jbaggott@arrl.net
+<my_lat:11>N037 32.542
+<rst_sent:3>-14
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>DM33
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<app_qrzlog_qsldate:8>20260606
+<time_off:4>0056
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>21.0753
+<cqz:1>3
+<my_city:9>SAN MATEO
+<eor>
+
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>8
+<gridsquare:6>EM79th
+<cont:2>NA
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-10
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>21.0753
+<time_off:4>0057
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<my_itu_zone:1>6
+<qth:12>West Chester
+<qso_date_off:8>20260606
+<band_rx:3>15m
+<call:6>WD8CYU
+<distance:4>3284
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>15m
+<cnty:9>OH,Butler
+<state:2>OH
+<freq:7>21.0753
+<qrzcom_qso_upload_status:1>Y
+<email:16>wd8cyu@gmail.com
+<rst_rcvd:3>-17
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:13>KEVIN D SCALF
+<my_cq_zone:1>3
+<lat:11>N039 18.080
+<app_qrzlog_logid:10>1461763547
+<lon:11>W084 21.880
+<time_on:4>0056
+<qsl_sent:1>N
+<eor>
+
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-11
+<my_cq_zone:1>3
+<name:15>ANDRE A VAN WYK
+<my_country:13>United States
+<lon:11>W092 32.520
+<app_qrzlog_logid:10>1461763548
+<lat:11>N034 56.250
+<qsl_sent:1>N
+<time_on:4>0129
+<state:2>AR
+<freq:7>21.0753
+<cnty:8>AR,Perry
+<qrzcom_qso_upload_status:1>Y
+<email:14>nj0f@yahoo.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>15m
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:7>Bigelow
+<distance:4>2671
+<call:4>NJ0F
+<band_rx:3>15m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<freq_rx:7>21.0753
+<cqz:1>4
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>0130
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>+15
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>7
+<cont:2>NA
+<gridsquare:4>EM34
+<eor>
+
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>21.0753
+<time_off:4>0207
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-04
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM12
+<cont:2>NA
+<rst_rcvd:3>-17
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:17>James R McMasters
+<my_cq_zone:1>3
+<lat:11>N032 48.253
+<app_qrzlog_logid:10>1461763549
+<lon:11>W097 11.748
+<time_on:4>0206
+<qsl_sent:1>N
+<cnty:10>TX,Tarrant
+<freq:7>21.0753
+<state:2>TX
+<qrzcom_qso_upload_status:1>Y
+<email:13>km5po@aol.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>15m
+<my_itu_zone:1>6
+<qth:5>HURST
+<qso_date_off:8>20260606
+<band_rx:3>15m
+<call:5>KM5PO
+<distance:4>2332
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<eor>
+
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:6>Wausau
+<distance:4>2832
+<call:5>K6EIE
+<band_rx:3>15m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>15m
+<state:2>WI
+<freq:7>21.0753
+<cnty:11>WI,Marathon
+<qrzcom_qso_upload_status:1>Y
+<email:25>dkl.mountainman@yahoo.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-04
+<my_cq_zone:1>3
+<name:15>D KEITH LOWTHER
+<qsl_via:45>Direct w/SASE, LoTW preferred, EQSL or Bureau
+<my_country:13>United States
+<lon:11>W089 36.088
+<app_qrzlog_logid:10>1461763550
+<lat:11>N044 58.135
+<qsl_sent:1>N
+<time_on:4>0209
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<cont:2>NA
+<gridsquare:4>EN54
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>+03
+<freq_rx:7>21.0753
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0210
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<eor>
+
+<email:30>kazimierz_dlugosz@yahoo.com.br
+<freq:7>21.0753
+<qrzcom_qso_upload_status:1>Y
+<app_qrzlog_logid:10>1461763551
+<lat:11>S025 23.526
+<lon:11>W049 13.080
+<time_on:4>0218
+<qsl_sent:1>N
+<rst_rcvd:3>-13
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:29>KAZIMIERZ (Casimiro ) DLUGOSZ
+<qsl_via:50>ZA POŚREDNICTWEM BIURA LUB BEZPOŚREDNIEGO LUB LOTW
+<my_cq_zone:1>3
+<band_rx:3>15m
+<call:6>PY5ZHP
+<distance:5>10343
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_itu_zone:1>6
+<qth:8>Curitiba
+<qso_date_off:8>20260606
+<station_callsign:5>N6IMY
+<band:3>15m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:2>11
+<freq_rx:7>21.0753
+<time_off:4>0219
+<country:6>Brazil
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<gridsquare:8>GG54JO35
+<cont:2>SA
+<dxcc:3>108
+<mode:3>FT8
+<ituz:2>15
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<my_lat:11>N037 32.542
+<eor>
+
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:3>15m
+<call:5>KO4XJ
+<distance:4>2973
+<qth:7>PADUCAH
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<band:3>15m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<email:21>jd_hudson@comcast.net
+<qrzcom_qso_upload_status:1>Y
+<cnty:12>KY,McCracken
+<freq:7>21.0753
+<state:2>KY
+<time_on:4>0222
+<qsl_sent:1>N
+<app_qrzlog_logid:10>1461763552
+<lat:11>N037 00.210
+<lon:11>W088 30.097
+<my_country:13>United States
+<qsl_via:14>LOTW or DIRECT
+<name:13>JOHN D HUDSON
+<my_cq_zone:1>3
+<rst_rcvd:3>-08
+<qrzcom_qso_download_status:1>Y
+<gridsquare:4>EM57
+<cont:2>NA
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<rst_sent:3>-18
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>0223
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>21.0753
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<eor>
+
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-08
+<my_lat:11>N037 32.542
+<gridsquare:6>EM23fq
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>21.0753
+<time_off:4>0226
+<station_callsign:5>N6IMY
+<band:3>15m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<band_rx:3>15m
+<distance:4>2447
+<call:6>KB5TZN
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<my_itu_zone:1>6
+<qth:5>Paris
+<qso_date_off:8>20260606
+<app_qrzlog_logid:10>1461763553
+<lat:11>N033 40.053
+<lon:11>W095 32.147
+<qsl_sent:1>N
+<time_on:4>0225
+<rst_rcvd:3>-08
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:18>Dale L Loughmiller
+<cnty:8>TX,Lamar
+<freq:7>21.0753
+<state:2>TX
+<qrzcom_qso_upload_status:1>Y
+<eor>
+
+<time_off:4>0228
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>21.0753
+<cqz:1>9
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:5>Aruba
+<ituz:2>11
+<dxcc:2>91
+<mode:3>FT8
+<gridsquare:6>FK52al
+<cont:2>SA
+<my_lat:11>N037 32.542
+<rst_sent:3>+01
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<qrzcom_qso_upload_status:1>Y
+<freq:7>21.0753
+<email:14>DL4MM@KOLPE.de
+<my_country:13>United States
+<my_cq_zone:1>3
+<qsl_via:28>via Clublog OQRS / via DL4MM
+<name:13>Mathias Kolpe
+<rst_rcvd:3>-15
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0227
+<app_qrzlog_logid:10>1461763554
+<lat:11>N012 28.700
+<lon:11>W069 57.600
+<qth:3>- -
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<band_rx:3>15m
+<distance:4>5869
+<call:5>P40AA
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<iota:6>SA-036
+<band:3>15m
+<station_callsign:5>N6IMY
+<eor>
+
+<band:3>15m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<lotw_qslsdate:8>20260606
+<call:4>W9US
+<distance:4>2672
+<band_rx:3>15m
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:4>Ursa
+<time_on:4>0236
+<qsl_sent:1>N
+<lon:11>W091 27.480
+<app_qrzlog_logid:10>1461763555
+<lat:11>N040 03.750
+<name:15>EDWARD E COZART
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+00
+<email:17>Rohnboy@gmail.com
+<qrzcom_qso_upload_status:1>Y
+<freq:7>21.0753
+<state:2>IL
+<cnty:8>IL,Adams
+<rst_sent:3>-14
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>EN40
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<app_qrzlog_qsldate:8>20260606
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>0237
+<cqz:1>4
+<freq_rx:7>21.0753
+<qsl_rcvd:1>N
+<my_state:2>CA
+<eor>
+
+<station_callsign:5>N6IMY
+<band:3>15m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<distance:4>4099
+<call:4>N2NT
+<band_rx:3>15m
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<qso_date_off:8>20260606
+<qth:15>Monroe Township
+<my_itu_zone:1>6
+<lon:11>W074 26.531
+<app_qrzlog_logid:10>1461763556
+<lat:11>N040 20.074
+<qsl_sent:1>N
+<time_on:4>0242
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-20
+<my_cq_zone:1>3
+<name:14>ANDREW P BLANK
+<my_country:13>United States
+<email:18>andyn2nt@gmail.com
+<freq:7>21.0753
+<state:2>NJ
+<cnty:12>NJ,Middlesex
+<qrzcom_qso_upload_status:1>Y
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-17
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>FN20
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<freq_rx:7>21.0753
+<cqz:1>5
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0243
+<eor>
+
+<ituz:1>7
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:6>EN34db
+<my_lat:11>N037 32.542
+<rst_sent:3>+00
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>0249
+<freq_rx:7>21.0753
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:6>Waseca
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<distance:4>2500
+<call:5>KA0JW
+<band_rx:3>15m
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>15m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<freq:7>21.0753
+<state:2>MN
+<cnty:9>MN,Waseca
+<email:18>jmwilaby@gmail.com
+<my_cq_zone:1>3
+<name:16>JEFFREY M WILABY
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-01
+<qsl_sent:1>N
+<time_on:4>0248
+<lon:11>W093 40.343
+<lat:11>N044 03.073
+<app_qrzlog_logid:10>1461763557
+<eor>
+
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-18
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>EM13
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>7
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<freq_rx:7>21.0753
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0306
+<station_callsign:5>N6IMY
+<band:3>15m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<distance:4>2369
+<call:5>K5TIP
+<band_rx:3>15m
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<qso_date_off:8>20260606
+<qth:9>MC KINNEY
+<my_itu_zone:1>6
+<lon:11>W096 38.085
+<app_qrzlog_logid:10>1461763558
+<lat:11>N033 08.117
+<qsl_sent:1>N
+<time_on:4>0305
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-01
+<my_cq_zone:1>3
+<name:16>JOHN E MC FADDEN
+<my_country:13>United States
+<state:2>TX
+<freq:7>21.0753
+<cnty:9>TX,Collin
+<qrzcom_qso_upload_status:1>Y
+<eor>
+
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-15
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>7
+<cont:2>NA
+<gridsquare:4>DN96
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<cqz:1>4
+<freq_rx:7>14.0752
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0418
+<my_city:9>SAN MATEO
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260606
+<qth:8>Bismarck
+<my_itu_zone:1>6
+<call:5>W0ZRT
+<distance:4>2041
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-09
+<name:35>CENTRAL DAKOTA AMATEUR RAD CLUB INC
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W100 45.365
+<lat:11>N046 47.782
+<app_qrzlog_logid:10>1461763559
+<time_on:4>0417
+<qsl_sent:1>N
+<state:2>ND
+<freq:7>14.0752
+<cnty:11>ND,Burleigh
+<qrzcom_qso_upload_status:1>Y
+<eor>
+
+<cnty:8>IA,Emmet
+<freq:7>14.0752
+<state:2>IA
+<qrzcom_qso_upload_status:1>Y
+<app_qrzlog_logid:10>1461763560
+<lat:11>N043 24.220
+<lon:11>W094 49.849
+<time_on:4>0433
+<qsl_sent:1>N
+<rst_rcvd:3>-13
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:13>Craig E Began
+<my_cq_zone:1>3
+<band_rx:3>20m
+<call:5>K0UPT
+<distance:4>2399
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_itu_zone:1>6
+<qth:11>Estherville
+<qso_date_off:8>20260606
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0752
+<time_off:4>0434
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<gridsquare:6>EN23oj
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-13
+<my_lat:11>N037 32.542
+<eor>
+
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>2
+<cont:2>NA
+<gridsquare:6>EN42ks
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-12
+<cqz:1>4
+<freq_rx:7>14.0752
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>0447
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<app_qrzlog_qsldate:8>20260606
+<country:13>United States
+<qso_date_off:8>20260606
+<qth:10>Guttenberg
+<my_itu_zone:1>6
+<call:6>KF0RLZ
+<distance:4>2696
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<lotw_qslsdate:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<station_callsign:5>N6IMY
+<band:3>20m
+<state:2>IA
+<freq:7>14.0752
+<cnty:10>IA,Clayton
+<qrzcom_qso_upload_status:1>Y
+<email:24>williamroth882@gmail.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-07
+<name:14>William M Roth
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W091 06.520
+<lat:11>N042 47.312
+<app_qrzlog_logid:10>1461763561
+<time_on:4>0446
+<qsl_sent:1>N
+<eor>
+
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<my_itu_zone:1>6
+<qth:6>Joliet
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>2940
+<call:6>KC9GHA
+<my_country:13>United States
+<my_cq_zone:1>3
+<qsl_via:18>LOTW, DIRECT, BURO
+<name:15>David E Johnson
+<rst_rcvd:3>-18
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0448
+<lat:11>N041 33.267
+<app_qrzlog_logid:10>1461763562
+<lon:11>W088 09.006
+<qrzcom_qso_upload_status:1>Y
+<cnty:7>IL,Will
+<state:2>IL
+<freq:7>14.0752
+<email:16>kc9gha@gmail.com
+<my_lat:11>N037 32.542
+<rst_sent:3>-08
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:6>EN51wn
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>0449
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0752
+<cqz:1>4
+<my_city:9>SAN MATEO
+<eor>
+
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:3>20m
+<call:5>N9AOT
+<distance:4>2884
+<my_itu_zone:1>6
+<qth:7>FREMONT
+<qso_date_off:8>20260606
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<email:17>terryaot@live.com
+<qrzcom_qso_upload_status:1>Y
+<cnty:10>WI,Waupaca
+<freq:7>14.0752
+<state:2>WI
+<time_on:4>0515
+<qsl_sent:1>N
+<lat:11>N044 15.726
+<app_qrzlog_logid:10>1461763563
+<lon:11>W088 52.111
+<my_country:13>United States
+<qsl_via:10>eQSL, LoTW
+<name:17>TERRY G SCHILLING
+<my_cq_zone:1>3
+<rst_rcvd:3>-11
+<qrzcom_qso_download_status:1>Y
+<gridsquare:4>EN54
+<cont:2>NA
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<rst_sent:3>-10
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>0516
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>14.0752
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<eor>
+
+<app_qrzlog_qsldate:8>20260606
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<time_off:4>0603
+<cqz:1>4
+<freq_rx:7>14.0752
+<qsl_rcvd:1>N
+<my_state:2>CA
+<rst_sent:3>+01
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:6>EM29qa
+<ituz:1>7
+<mode:3>FT8
+<dxcc:3>291
+<time_on:4>0602
+<qsl_sent:1>N
+<lon:11>W094 39.140
+<app_qrzlog_logid:10>1461763564
+<lat:11>N039 02.008
+<name:13>Philip J Folk
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-04
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0752
+<state:2>KS
+<cnty:10>KS,Johnson
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<lotw_qslsdate:8>20260606
+<call:6>KF0PIK
+<distance:4>2407
+<band_rx:3>20m
+<qso_date_off:8>20260606
+<qth:7>Mission
+<my_itu_zone:1>6
+<eor>
+
+<rst_sent:3>-11
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<gridsquare:8>QG52XL58
+<cont:2>OC
+<ituz:2>55
+<dxcc:3>150
+<mode:3>FT8
+<country:9>Australia
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>0722
+<my_state:2>CA
+<qsl_rcvd:1>N
+<cqz:2>30
+<freq_rx:7>14.0752
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<iota:6>OC-001
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:3>20m
+<call:6>VK4BPK
+<distance:5>11483
+<my_itu_zone:1>6
+<qth:36>BLUE MOUNTAIN HEIGHTS TOOWOOMBA, QLD
+<qso_date_off:8>20260606
+<time_on:4>0721
+<qsl_sent:1>N
+<app_qrzlog_logid:10>1461763565
+<lat:11>S027 30.269
+<lon:11>E151 57.704
+<my_country:13>United States
+<name:10>P. B. KING
+<my_cq_zone:1>3
+<rst_rcvd:3>-13
+<qrzcom_qso_download_status:1>Y
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0752
+<eor>
+
+<email:25>paulwallace70@bigpond.com
+<freq:7>14.0752
+<qrzcom_qso_upload_status:1>Y
+<lon:11>E151 46.527
+<app_qrzlog_logid:10>1461763566
+<lat:11>S032 45.689
+<qsl_sent:1>N
+<time_on:4>0727
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-12
+<my_cq_zone:1>3
+<name:12>Paul Wallace
+<my_country:13>United States
+<distance:5>11833
+<call:5>VK1OZ
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:15>Raymond Terrace
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<my_city:9>SAN MATEO
+<freq_rx:7>14.0752
+<cqz:2>30
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0728
+<country:9>Australia
+<app_qrzlog_qsldate:8>20260606
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<cont:2>OC
+<gridsquare:4>QF57
+<mode:3>FT8
+<dxcc:3>150
+<ituz:2>59
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-16
+<my_lat:11>N037 32.542
+<eor>
+
+<freq:7>50.3143
+<state:2>AZ
+<cnty:7>AZ,Pima
+<qrzcom_qso_upload_status:1>Y
+<email:17>k7vay@outlook.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+00
+<name:13>DENNIS P PUGH
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W110 47.286
+<lat:11>N032 06.375
+<app_qrzlog_logid:10>1461853714
+<time_on:4>1512
+<qsl_sent:1>N
+<qso_date_off:8>20260606
+<qth:6>TUCSON
+<my_itu_zone:1>6
+<call:5>K7VAY
+<distance:4>1209
+<band_rx:2>6m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<lotw_qslsdate:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:2>6m
+<freq_rx:7>50.3143
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1513
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>DM42
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-01
+<eor>
+
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>50.3143
+<time_off:4>1518
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>+02
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>DN22
+<cont:2>NA
+<rst_rcvd:3>+04
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:15>JAMES P KENNEDY
+<app_qrzlog_logid:10>1461853715
+<lat:11>N042 33.514
+<lon:11>W114 27.760
+<qsl_sent:1>N
+<time_on:4>1517
+<cnty:13>ID,Twin Falls
+<state:2>ID
+<freq:7>50.3143
+<qrzcom_qso_upload_status:1>Y
+<email:19>w7ouu.jpk@gmail.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:2>6m
+<qth:10>TWIN FALLS
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<band_rx:2>6m
+<distance:3>867
+<call:5>W7OUU
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<eor>
+
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<station_callsign:5>N6IMY
+<band:2>6m
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:13>American Fork
+<call:6>KM7BYT
+<distance:3>958
+<band_rx:2>6m
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-09
+<name:11>Jacob Pagel
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W111 48.102
+<app_qrzlog_logid:10>1461853716
+<lat:11>N040 22.503
+<time_on:4>1553
+<qsl_sent:1>N
+<freq:7>50.3143
+<state:2>UT
+<cnty:7>UT,Utah
+<qrzcom_qso_upload_status:1>Y
+<email:23>jacob.k.pagel@gmail.com
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-14
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>6
+<cont:2>NA
+<gridsquare:6>DN40cj
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<app_qrzlog_qsldate:8>20260606
+<country:13>United States
+<cqz:1>3
+<freq_rx:7>50.3143
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1555
+<my_city:9>SAN MATEO
+<eor>
+
+<band_rx:2>6m
+<distance:2>61
+<call:5>KE6QR
+<lotw_qslsdate:8>20260606
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<my_itu_zone:1>6
+<qth:7>Vallejo
+<qso_date_off:8>20260606
+<station_callsign:5>N6IMY
+<band:2>6m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<email:17>ke6qr@COMCAST.NET
+<cnty:9>CA,Solano
+<state:2>CA
+<freq:7>50.3143
+<qrzcom_qso_upload_status:1>Y
+<app_qrzlog_logid:10>1461853717
+<lat:11>N038 05.715
+<lon:11>W122 12.770
+<qsl_sent:1>N
+<time_on:4>1557
+<rst_rcvd:3>-07
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:12>Gary W Gross
+<gridsquare:4>CM88
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>6
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-05
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>50.3143
+<cqz:1>3
+<time_off:4>1558
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<eor>
+
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>1600
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>3
+<freq_rx:7>50.3143
+<rst_sent:3>-03
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<gridsquare:4>CN85
+<cont:2>NA
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<time_on:4>1559
+<qsl_sent:1>N
+<lat:11>N045 41.564
+<app_qrzlog_logid:10>1461853718
+<lon:11>W122 41.556
+<my_country:13>United States
+<name:18>Benjamin J Kaufman
+<my_cq_zone:1>3
+<rst_rcvd:3>-04
+<qrzcom_qso_download_status:1>Y
+<qrzcom_qso_upload_status:1>Y
+<cnty:8>WA,Clark
+<state:2>WA
+<freq:7>50.3143
+<band:2>6m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:2>6m
+<call:5>N7ZZE
+<distance:3>907
+<my_itu_zone:1>6
+<qth:9>Vancouver
+<qso_date_off:8>20260606
+<eor>
+
+<my_lat:11>N037 32.542
+<rst_sent:3>+04
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:1>2
+<dxcc:1>1
+<mode:3>FT8
+<gridsquare:6>CN89li
+<cont:2>NA
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:6>Canada
+<time_off:4>1602
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>50.3143
+<cqz:1>3
+<my_city:9>SAN MATEO
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:2>6m
+<station_callsign:5>N6IMY
+<my_itu_zone:1>6
+<qth:15>NORTH VANCOUVER
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<band_rx:2>6m
+<distance:4>1314
+<call:6>VA7GEM
+<my_country:13>United States
+<my_cq_zone:1>3
+<qsl_via:39>EQSL ONLY - DIRECT WITH SAE AND POSTAGE
+<name:13>Barry Johnson
+<rst_rcvd:3>+10
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>1601
+<app_qrzlog_logid:10>1461853719
+<lat:11>N049 21.096
+<lon:11>W123 04.590
+<qrzcom_qso_upload_status:1>Y
+<freq:7>50.3143
+<email:14>va7gem@shaw.ca
+<eor>
+
+<my_cq_zone:1>3
+<name:17>EDUARD VAN KEULEN
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<qsl_sent:1>N
+<time_on:4>1605
+<lon:11>W121 41.910
+<app_qrzlog_logid:10>1461853720
+<lat:11>N037 06.888
+<qrzcom_qso_upload_status:1>Y
+<freq:7>50.3143
+<state:2>CA
+<cnty:14>CA,Santa Clara
+<email:14>w6edy@arrl.net
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:2>6m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260606
+<qth:11>MORGAN HILL
+<my_itu_zone:1>6
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<distance:2>70
+<call:5>W6EDY
+<band_rx:2>6m
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>1606
+<freq_rx:7>50.3143
+<cqz:1>3
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<rst_sent:3>-02
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>6
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:8>CM97DC67
+<eor>
+
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<freq_rx:7>50.3143
+<cqz:1>3
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>1619
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-10
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>6
+<cont:2>NA
+<gridsquare:4>CM96
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-11
+<my_cq_zone:1>3
+<name:17>CRAIG A HARLAMOFF
+<my_country:13>United States
+<lon:11>W121 57.148
+<app_qrzlog_logid:10>1461853721
+<lat:11>N036 58.695
+<qsl_sent:1>N
+<time_on:4>1618
+<freq:7>50.3143
+<state:2>CA
+<cnty:13>CA,Santa Cruz
+<qrzcom_qso_upload_status:1>Y
+<email:22>monterey10@hotmail.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:2>6m
+<qso_date_off:8>20260606
+<qth:8>CAPITOLA
+<my_itu_zone:1>6
+<distance:2>69
+<call:5>N6SBN
+<band_rx:2>6m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<eor>
+
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:2>6m
+<station_callsign:5>N6IMY
+<qth:6>OLATHE
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<band_rx:2>6m
+<distance:4>1250
+<call:4>W9RM
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:17>KEITH J MOREHOUSE
+<qsl_via:31>VIA ARRL'S LOGBOOK OF THE WORLD
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>1622
+<lat:11>N038 33.700
+<app_qrzlog_logid:10>1461853722
+<lon:11>W108 02.600
+<qrzcom_qso_upload_status:1>Y
+<cnty:11>CO,Montrose
+<freq:7>50.3143
+<state:2>CO
+<email:13>w9rm@arrl.net
+<my_lat:11>N037 32.542
+<rst_sent:3>+29
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>7
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:6>DM58xn
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>1623
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>50.3143
+<my_city:9>SAN MATEO
+<eor>
+
+<qth:8>Ferndale
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<band_rx:2>6m
+<distance:4>1256
+<call:5>KF7PG
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:2>6m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:10>WA,Whatcom
+<state:2>WA
+<freq:7>50.3143
+<email:22>jhofstrand45@gmail.com
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:20>JOHN M HOFSTRAND, JR
+<qsl_via:24>DIRECT, LOTW, eQSL, BURO
+<rst_rcvd:3>-08
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>1713
+<app_qrzlog_logid:10>1461853723
+<lat:11>N048 50.035
+<lon:11>W122 39.569
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>CN88
+<cont:2>NA
+<my_lat:11>N037 32.542
+<rst_sent:3>-13
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>1714
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>50.3143
+<cqz:1>3
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<eor>
+
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:16>Colorado Springs
+<distance:4>1541
+<call:5>KE0UI
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<freq:7>14.0913
+<state:2>CO
+<cnty:10>CO,El Paso
+<qrzcom_qso_upload_status:1>Y
+<email:34>bnorth@humancenteredstrategies.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-21
+<my_cq_zone:1>3
+<name:14>Robert A North
+<my_country:13>United States
+<lon:11>W104 41.892
+<app_qrzlog_logid:10>1461853724
+<lat:11>N038 59.222
+<qsl_sent:1>N
+<time_on:4>2013
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>DM78
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-19
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2014
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<eor>
+
+<app_qrzlog_status:1>C
+<iota:4>none
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qth:25>San Buenaventura Coahuila
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:3>20m
+<call:6>XE2SSB
+<distance:4>2262
+<my_country:13>United States
+<name:10>Edgar Peña
+<qsl_via:20>Direct only with G/S
+<my_cq_zone:1>3
+<rst_rcvd:3>-21
+<qrzcom_qso_download_status:1>Y
+<time_on:4>2022
+<qsl_sent:1>N
+<lat:11>N027 04.045
+<app_qrzlog_logid:10>1461853725
+<lon:11>W101 32.598
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<my_lat:11>N037 32.542
+<rst_sent:3>-19
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:1>6
+<dxcc:2>50
+<mode:3>FT8
+<gridsquare:4>DL97
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:6>Mexico
+<app_qrzlog_qsldate:8>20260607
+<time_off:4>2023
+<my_state:2>CA
+<qsl_rcvd:1>N
+<cqz:1>6
+<freq_rx:7>14.0913
+<my_city:9>SAN MATEO
+<eor>
+
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<app_qrzlog_qsldate:8>20260606
+<country:13>United States
+<time_off:4>2028
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>3
+<freq_rx:7>14.0913
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<rst_sent:3>-19
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>CN86
+<cont:2>NA
+<my_country:13>United States
+<name:18>Robert L Cosentino
+<my_cq_zone:1>3
+<rst_rcvd:3>-21
+<qrzcom_qso_download_status:1>Y
+<time_on:4>2027
+<qsl_sent:1>N
+<app_qrzlog_logid:10>1461853726
+<lat:11>N046 09.087
+<lon:11>W123 21.517
+<qrzcom_qso_upload_status:1>Y
+<cnty:12>WA,Wahkiakum
+<state:2>WA
+<freq:7>14.0913
+<email:14>Bob@wb6age.com
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qth:9>Cathlamet
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<band_rx:3>20m
+<call:6>WB6AGE
+<distance:3>961
+<eor>
+
+<qth:9>SAN MATEO
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260606
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:1>2
+<call:6>KH6JRB
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:12>CA,San Mateo
+<state:2>CA
+<freq:7>14.0913
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:13>GARY NAKAYAMA
+<rst_rcvd:3>-21
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>2030
+<app_qrzlog_logid:10>1461853727
+<lat:11>N037 32.389
+<lon:11>W122 18.214
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>CM87
+<cont:2>NA
+<my_lat:11>N037 32.542
+<rst_sent:3>-19
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>2031
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>3
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<eor>
+
+<state:2>CO
+<freq:7>14.0913
+<cnty:11>CO,Arapahoe
+<qrzcom_qso_upload_status:1>Y
+<email:15>KE0NRE@ARRL.NET
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-21
+<my_cq_zone:1>3
+<name:16>JAMES E MC NAMEE
+<my_country:13>United States
+<lon:11>W105 01.091
+<app_qrzlog_logid:10>1461853728
+<lat:11>N039 35.238
+<qsl_sent:1>N
+<time_on:4>2036
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:9>LITTLETON
+<distance:4>1515
+<call:6>KE0NRE
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<freq_rx:7>14.0913
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2039
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>7
+<cont:2>NA
+<gridsquare:4>DM79
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<eor>
+
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>6
+<gridsquare:4>DM33
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>3
+<time_off:4>2050
+<my_city:9>SAN MATEO
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qth:8>SUN CITY
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<band_rx:3>20m
+<distance:4>1002
+<call:4>W7PP
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<qsl_via:25>LOTW, EQSL, DIRECT W/SASE
+<name:14>RICHARD R HALE
+<app_qrzlog_logid:10>1461883227
+<lat:11>N033 38.570
+<lon:11>W112 16.512
+<qsl_sent:1>N
+<time_on:4>2049
+<cnty:11>AZ,Maricopa
+<state:2>AZ
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<email:13>w7pp@arrl.net
+<eor>
+
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EN00
+<my_lat:11>N037 32.542
+<rst_sent:3>-19
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>2055
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qso_date_off:8>20260606
+<qth:9>LITTLETON
+<my_itu_zone:1>6
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<distance:4>1507
+<call:4>W0ZA
+<band_rx:3>20m
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>NE
+<cnty:12>CO,Jefferson
+<email:14>wb0nha@aol.com
+<my_cq_zone:1>3
+<name:14>GREGORY B DUNN
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<qsl_sent:1>N
+<time_on:4>2054
+<lon:11>W105 07.193
+<lat:11>N039 36.110
+<app_qrzlog_logid:10>1461883228
+<eor>
+
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EN00
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2057
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qso_date_off:8>20260606
+<qth:9>LITTLETON
+<my_itu_zone:1>6
+<distance:4>1507
+<call:4>W0ZA
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<freq:7>14.0913
+<state:2>NE
+<cnty:12>CO,Jefferson
+<qrzcom_qso_upload_status:1>Y
+<email:14>wb0nha@aol.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<my_cq_zone:1>3
+<name:14>GREGORY B DUNN
+<my_country:13>United States
+<lon:11>W105 07.193
+<lat:11>N039 36.110
+<app_qrzlog_logid:10>1461883229
+<qsl_sent:1>N
+<time_on:4>2056
+<eor>
+
+<my_city:9>SAN MATEO
+<cqz:1>4
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2105
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<cont:2>NA
+<gridsquare:4>EN12
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>7
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<my_lat:11>N037 32.542
+<email:21>mnickolaus7@gmail.com
+<freq:7>14.0913
+<state:2>NE
+<cnty:9>NE,Dakota
+<qrzcom_qso_upload_status:1>Y
+<lon:11>W096 24.595
+<lat:11>N042 27.582
+<app_qrzlog_logid:10>1461883230
+<time_on:4>2104
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<qsl_via:24>LOTW EQSL BUREAU OR MAIL
+<name:19>MICHAEL E NICKOLAUS
+<my_cq_zone:1>3
+<my_country:13>United States
+<call:4>NF0N
+<distance:4>2261
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<lotw_qslsdate:8>20260606
+<qso_date_off:8>20260606
+<qth:16>SOUTH SIOUX CITY
+<my_itu_zone:1>6
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<eor>
+
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_itu_zone:1>6
+<qth:8>SUN CITY
+<qso_date_off:8>20260606
+<band_rx:3>20m
+<distance:4>1002
+<call:4>W7PP
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<rst_rcvd:3>-02
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:14>RICHARD R HALE
+<qsl_via:25>LOTW, EQSL, DIRECT W/SASE
+<app_qrzlog_logid:10>1461883231
+<lat:11>N033 38.570
+<lon:11>W112 16.512
+<qsl_sent:1>N
+<time_on:4>2110
+<cnty:11>AZ,Maricopa
+<state:2>AZ
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<email:13>w7pp@arrl.net
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-19
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>6
+<gridsquare:6>DM33up
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>3
+<time_off:4>2111
+<my_city:9>SAN MATEO
+<eor>
+
+<rst_rcvd:3>-02
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:19>MICHAEL E NICKOLAUS
+<qsl_via:24>LOTW EQSL BUREAU OR MAIL
+<my_cq_zone:1>3
+<app_qrzlog_logid:10>1461883232
+<lat:11>N042 27.582
+<lon:11>W096 24.595
+<time_on:4>2136
+<qsl_sent:1>N
+<cnty:9>NE,Dakota
+<state:2>NE
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<email:21>mnickolaus7@gmail.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_itu_zone:1>6
+<qth:16>SOUTH SIOUX CITY
+<qso_date_off:8>20260606
+<band_rx:3>20m
+<call:4>NF0N
+<distance:4>2261
+<lotw_qslsdate:8>20260606
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<my_state:2>CA
+<qsl_rcvd:1>N
+<cqz:1>4
+<freq_rx:7>14.0913
+<time_off:4>2137
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>7
+<gridsquare:4>EN12
+<cont:2>NA
+<eor>
+
+<cont:2>NA
+<gridsquare:4>CN87
+<ituz:1>6
+<mode:3>FT8
+<dxcc:3>291
+<rst_sent:3>-19
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>2141
+<cqz:1>3
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<lotw_qslsdate:8>20260606
+<call:5>N7VGO
+<distance:4>1084
+<band_rx:3>20m
+<qso_date_off:8>20260606
+<qth:6>Tacoma
+<my_itu_zone:1>6
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<email:17>n7vgo@hotmail.com
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>WA
+<cnty:9>WA,Pierce
+<time_on:4>2140
+<qsl_sent:1>N
+<lon:11>W122 22.930
+<app_qrzlog_logid:10>1461883233
+<lat:11>N047 17.632
+<name:16>Julien V Baldwin
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-02
+<eor>
+
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2156
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EN52
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-02
+<my_cq_zone:1>3
+<name:15>OLAF E NURMEPUU
+<qsl_via:30>Bureau, LoTW, Direct with SASE
+<my_country:13>United States
+<lon:11>W088 18.166
+<app_qrzlog_logid:10>1461883234
+<lat:11>N042 09.625
+<qsl_sent:1>N
+<time_on:4>2155
+<freq:7>14.0913
+<state:2>IL
+<cnty:10>IL,McHenry
+<qrzcom_qso_upload_status:1>Y
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:9>ALGONQUIN
+<distance:4>2925
+<call:4>W9FY
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<eor>
+
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260606
+<qth:8>Rathdrum
+<my_itu_zone:1>6
+<call:5>N7CKJ
+<distance:4>1223
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<lotw_qslsdate:8>20260606
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-02
+<name:13>RANDY A JONES
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W116 52.500
+<lat:11>N047 48.750
+<app_qrzlog_logid:10>1461883235
+<time_on:4>2221
+<qsl_sent:1>N
+<freq:7>14.0913
+<state:2>ID
+<cnty:11>ID,Kootenai
+<qrzcom_qso_upload_status:1>Y
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<rst_sent:3>-19
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>6
+<cont:2>NA
+<gridsquare:4>DN17
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<cqz:1>3
+<freq_rx:7>14.0913
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>2222
+<my_city:9>SAN MATEO
+<eor>
+
+<country:5>Japan
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>2226
+<freq_rx:7>14.0913
+<cqz:2>25
+<my_state:2>CA
+<qsl_rcvd:1>N
+<rst_sent:3>-19
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<cont:2>AS
+<gridsquare:4>QM08
+<ituz:2>45
+<mode:3>FT8
+<dxcc:3>339
+<qsl_sent:1>N
+<time_on:4>2225
+<lon:11>E140 17.318
+<app_qrzlog_logid:10>1461883236
+<lat:11>N038 20.182
+<my_cq_zone:1>3
+<name:12>SATO KOUETSU
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-02
+<email:13>jh7qxj@qxj.jp
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<iota:6>AS-007
+<my_gridsquare:6>CM87UN
+<qrzcom_qso_upload_date:8>20260606
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260606
+<distance:4>8083
+<call:6>JH7QXJ
+<band_rx:3>20m
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:8>YAMAGATA
+<eor>
+
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260606
+<qth:7>Holland
+<my_itu_zone:1>6
+<distance:4>3098
+<call:4>K8LG
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260606
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_download_status:1>Y
+<my_cq_zone:1>3
+<name:13>Grace A Papay
+<qsl_via:19>VIA DIRECT AND LOTW
+<my_country:13>United States
+<lon:11>W086 10.604
+<app_qrzlog_logid:10>1462437087
+<lat:11>N042 49.824
+<qsl_sent:1>N
+<time_on:4>2248
+<freq:7>14.0913
+<state:2>MI
+<cnty:9>MI,Ottawa
+<qrzcom_qso_upload_status:1>Y
+<email:20>k8lg.grace@gmail.com
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<cont:2>NA
+<gridsquare:4>EN62
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<freq_rx:7>14.0913
+<cqz:1>4
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>2249
+<my_city:9>SAN MATEO
+<eor>
+
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EM55
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>2310
+<cqz:1>4
+<freq_rx:7>14.0913
+<my_state:2>CA
+<qsl_rcvd:1>N
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<qso_date_off:8>20260606
+<qth:10>Adamsville
+<my_itu_zone:1>6
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260606
+<qrzcom_qso_upload_date:8>20260608
+<lotw_qslsdate:8>20260608
+<call:5>AA4PA
+<distance:4>3033
+<band_rx:3>20m
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>TN
+<cnty:9>TN,Hardin
+<name:19>Remote Contest Club
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<time_on:4>2309
+<qsl_sent:1>N
+<lon:11>W088 19.049
+<app_qrzlog_logid:10>1462437088
+<lat:11>N035 17.078
+<eor>
+
+<email:19>nkajita@outlook.com
+<freq:7>14.0913
+<state:2>MA
+<cnty:12>MA,Middlesex
+<qrzcom_qso_upload_status:1>Y
+<lon:11>W071 05.704
+<app_qrzlog_logid:10>1462437089
+<lat:11>N042 32.264
+<time_on:4>2329
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<name:15>Noriyuki Kajita
+<my_cq_zone:1>3
+<my_country:13>United States
+<call:5>AA1NK
+<distance:4>4326
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260606
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260606
+<my_itu_zone:1>6
+<qth:7>Reading
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<my_city:9>SAN MATEO
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2330
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<cont:2>NA
+<gridsquare:4>FN42
+<mode:3>FT8
+<dxcc:3>291
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<eor>
+
+<email:19>nkajita@outlook.com
+<cnty:12>MA,Middlesex
+<state:2>MA
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<lat:11>N042 32.264
+<app_qrzlog_logid:10>1462437090
+<lon:11>W071 05.704
+<time_on:4>2330
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:15>Noriyuki Kajita
+<my_cq_zone:1>3
+<band_rx:3>20m
+<call:5>AA1NK
+<distance:4>4326
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260606
+<my_itu_zone:1>6
+<qth:7>Reading
+<qso_date_off:8>20260606
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<time_off:4>2331
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<gridsquare:4>FN42
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<eor>
+
+<qrzcom_qso_upload_status:1>Y
+<cnty:7>OR,Lane
+<state:2>OR
+<freq:7>14.0913
+<email:17>K7TTK@hotmail.com
+<my_country:13>United States
+<name:15>Timothy A Smith
+<my_cq_zone:1>3
+<qrzcom_qso_download_status:1>Y
+<time_on:4>2332
+<qsl_sent:1>N
+<lat:11>N044 00.839
+<app_qrzlog_logid:10>1462437091
+<lon:11>W123 04.174
+<qth:6>Eugene
+<my_itu_zone:1>6
+<qso_date_off:8>20260606
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260606
+<band_rx:3>20m
+<call:5>K7TTK
+<distance:3>722
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<time_off:4>2333
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>3
+<freq_rx:7>14.0913
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>CN84
+<cont:2>NA
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<eor>
+
+<email:24>chris.lukken@verizon.net
+<cnty:11>NY,Saratoga
+<state:2>NY
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<lat:11>N042 48.507
+<app_qrzlog_logid:10>1462437092
+<lon:11>W073 45.468
+<time_on:4>2346
+<qsl_sent:1>N
+<rst_rcvd:3>-24
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:20>Christopher A Lukken
+<my_cq_zone:1>3
+<band_rx:3>20m
+<call:6>KD2QWM
+<distance:4>4106
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260606
+<my_itu_zone:1>6
+<qth:8>Halfmoon
+<qso_date_off:8>20260606
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>5
+<freq_rx:7>14.0913
+<time_off:4>2348
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<gridsquare:6>FN32ct
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-18
+<my_lat:11>N037 32.542
+<eor>
+
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<call:5>AK6IM
+<distance:1>3
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<qth:7>BELMONT
+<my_itu_zone:1>6
+<lon:11>W122 17.884
+<app_qrzlog_logid:10>1462437093
+<lat:11>N037 31.067
+<time_on:4>0000
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-24
+<name:14>AARON J HELLER
+<my_cq_zone:1>3
+<my_country:13>United States
+<email:14>AK6IM@arrl.net
+<freq:7>14.0913
+<state:2>CA
+<cnty:12>CA,San Mateo
+<qrzcom_qso_upload_status:1>Y
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>CM87
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>6
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<cqz:1>3
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0001
+<eor>
+
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<call:4>K8BF
+<distance:4>3503
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:7>Ravenna
+<time_on:4>0042
+<qsl_sent:1>N
+<lon:11>W081 23.925
+<lat:11>N041 19.698
+<app_qrzlog_logid:10>1462437094
+<name:41>Portage County Amateur Radio Service Inc.
+<qsl_via:16>kd8skl@yahoo.com
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-14
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>OH
+<cnty:9>OH,Summit
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>EN91
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<time_off:4>0043
+<cqz:1>4
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<eor>
+
+<band_rx:3>20m
+<distance:3>798
+<call:5>W4IDX
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<my_itu_zone:1>6
+<qth:16>LAKE HAVASU CITY
+<qso_date_off:8>20260607
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<email:19>ekugrad87@yahoo.com
+<cnty:9>AZ,Mohave
+<state:2>AZ
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<lat:11>N034 27.416
+<app_qrzlog_logid:10>1462437095
+<lon:11>W114 15.685
+<qsl_sent:1>N
+<time_on:4>0227
+<rst_rcvd:3>-14
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:15>DAVID A ROBBINS
+<gridsquare:4>DM24
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>7
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>3
+<time_off:4>0228
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<eor>
+
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260607
+<qth:8>STAMFORD
+<my_itu_zone:1>6
+<call:6>WA2BOT
+<distance:4>4146
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-14
+<name:16>JEFFREY L PULVER
+<qsl_via:9>LoTW ONLY
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W073 44.561
+<lat:11>N040 47.716
+<app_qrzlog_logid:10>1462437096
+<time_on:4>0229
+<qsl_sent:1>N
+<freq:7>14.0913
+<state:2>CT
+<cnty:9>NY,Nassau
+<qrzcom_qso_upload_status:1>Y
+<email:15>wa2bot@arrl.net
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<cont:2>NA
+<gridsquare:4>FN32
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<cqz:1>5
+<freq_rx:7>14.0913
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>0230
+<my_city:9>SAN MATEO
+<eor>
+
+<my_itu_zone:1>6
+<qth:6>CANTON
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>3303
+<call:4>K4EA
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:12>GA,Chattooga
+<state:2>GA
+<freq:7>14.0913
+<email:13>neal@k4ea.net
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:15>NEAL B SULMEYER
+<qsl_via:13>SASE required
+<rst_rcvd:3>-14
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0231
+<lat:11>N034 34.691
+<app_qrzlog_logid:10>1462437097
+<lon:11>W085 28.845
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM74
+<cont:2>NA
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>0232
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<eor>
+
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>FN21
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<time_off:4>0233
+<freq_rx:7>14.0913
+<cqz:1>5
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:10>Lake Ariel
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>3995
+<call:4>KA3E
+<band_rx:3>20m
+<my_cq_zone:1>3
+<name:11>Paul E Coar
+<qsl_via:4>LOTW
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-14
+<qsl_sent:1>N
+<time_on:4>0232
+<lon:11>W075 24.635
+<lat:11>N041 30.269
+<app_qrzlog_logid:10>1462437098
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>PA
+<cnty:8>PA,Wayne
+<email:13>KA3E@ARRL.NET
+<eor>
+
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<my_state:2>CA
+<qsl_rcvd:1>N
+<cqz:1>3
+<freq_rx:7>14.0913
+<time_off:4>0250
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<gridsquare:4>DM12
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>6
+<lat:11>N032 58.752
+<app_qrzlog_logid:10>1462437099
+<lon:11>W117 07.500
+<time_on:4>0248
+<qsl_sent:1>N
+<rst_rcvd:3>-14
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:13>DAVID A KLINE
+<my_cq_zone:1>3
+<email:16>ke6mya@gmail.com
+<cnty:12>CA,San Diego
+<state:2>CA
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<band_rx:3>20m
+<call:6>KE6MYA
+<distance:3>690
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_itu_zone:1>6
+<qth:9>San Diego
+<qso_date_off:8>20260607
+<eor>
+
+<call:5>W4SMF
+<distance:4>3971
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<qth:9>SOUTHPORT
+<my_itu_zone:1>6
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<email:16>mrebok@ec.rr.com
+<freq:7>14.0913
+<state:2>NC
+<cnty:12>NC,Brunswick
+<qrzcom_qso_upload_status:1>Y
+<lon:11>W078 03.645
+<app_qrzlog_logid:10>1462437100
+<lat:11>N034 01.468
+<time_on:4>0251
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-14
+<name:15>Michael C Rebok
+<my_cq_zone:1>3
+<my_country:13>United States
+<cont:2>NA
+<gridsquare:4>FM04
+<mode:3>FT8
+<dxcc:3>291
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0252
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<eor>
+
+<qrzcom_qso_upload_status:1>Y
+<cnty:12>CO,Jefferson
+<state:2>NE
+<freq:7>14.0913
+<email:14>wb0nha@aol.com
+<my_country:13>United States
+<name:14>GREGORY B DUNN
+<my_cq_zone:1>3
+<rst_rcvd:3>-14
+<qrzcom_qso_download_status:1>Y
+<time_on:4>0252
+<qsl_sent:1>N
+<lat:11>N039 36.110
+<app_qrzlog_logid:10>1462437101
+<lon:11>W105 07.193
+<my_itu_zone:1>6
+<qth:9>LITTLETON
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<band_rx:3>20m
+<call:4>W0ZA
+<distance:4>1507
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<time_off:4>0253
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EN00
+<cont:2>NA
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<eor>
+
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<my_itu_zone:1>6
+<qth:9>STREETMAN
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>2453
+<call:4>NA5M
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:18>FRANK N ARTHUR, JR
+<qsl_via:43>QRZ and LoTW daily. Cards and eQSL welcome.
+<rst_rcvd:3>-14
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0256
+<app_qrzlog_logid:10>1462437102
+<lat:11>N031 56.250
+<lon:11>W096 12.480
+<qrzcom_qso_upload_status:1>Y
+<cnty:10>TX,Navarro
+<state:2>TX
+<freq:7>14.0913
+<email:19>heyfranka@gmail.com
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>7
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM11
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>0257
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>14.0913
+<cqz:1>4
+<my_city:9>SAN MATEO
+<eor>
+
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM80
+<cont:2>NA
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<time_off:4>0259
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>5
+<my_city:9>SAN MATEO
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<my_itu_zone:1>6
+<qth:8>Live Oak
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>3688
+<call:5>N4SVC
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:27>Suwannee Amateur Radio Club
+<qsl_via:24>LoTW, and/or Direct Mail
+<rst_rcvd:3>-14
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0258
+<lat:11>N030 20.822
+<app_qrzlog_logid:10>1462437103
+<lon:11>W082 56.721
+<qrzcom_qso_upload_status:1>Y
+<cnty:11>FL,Suwannee
+<state:2>FL
+<freq:7>14.0913
+<email:21>n4svc@suwanneearc.org
+<eor>
+
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>8
+<gridsquare:4>FN20
+<cont:2>NA
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>14.0913
+<cqz:1>5
+<time_off:4>0302
+<my_city:9>SAN MATEO
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_itu_zone:1>6
+<qth:13>Staten Island
+<qso_date_off:8>20260607
+<band_rx:3>20m
+<distance:4>4118
+<call:6>KC2GOW
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<rst_rcvd:3>-14
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<qsl_via:4>LoTW
+<name:14>Andrew M Genau
+<app_qrzlog_logid:10>1462437104
+<lat:11>N040 36.668
+<lon:11>W074 07.995
+<qsl_sent:1>N
+<time_on:4>0301
+<cnty:11>NY,Richmond
+<state:2>NY
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<email:16>kc2gow@gmail.com
+<eor>
+
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<iota:6>OC-019
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<qth:8>Pepeekeo
+<my_itu_zone:1>6
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>3729
+<call:6>KH6RDO
+<band_rx:3>20m
+<my_cq_zone:1>3
+<name:15>Darrell H Asuka
+<qsl_via:61>Lotw, eQSL, or Mail to: 2181-A Kaumana Dr, Hilo, Hawaii 96720
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-14
+<qsl_sent:1>N
+<time_on:4>0305
+<lon:11>W155 06.320
+<lat:11>N019 49.957
+<app_qrzlog_logid:10>1462437105
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>HI
+<email:15>KH6RDO@arrl.net
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:2>61
+<mode:3>FT8
+<dxcc:3>110
+<cont:2>OC
+<gridsquare:4>BK29
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:6>Hawaii
+<app_qrzlog_qsldate:8>20260608
+<time_off:4>0306
+<freq_rx:7>14.0913
+<cqz:2>31
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<eor>
+
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qth:7>CALGARY
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>1632
+<call:5>VE6IV
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:18>Kirby Greg Nesbitt
+<rst_rcvd:3>-18
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0311
+<lat:11>N051 03.048
+<app_qrzlog_logid:10>1462437106
+<lon:11>W114 11.328
+<qrzcom_qso_upload_status:1>Y
+<state:2>AB
+<freq:7>14.0913
+<email:14>ve6iv@myrac.ca
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<dxcc:1>1
+<mode:3>FT8
+<gridsquare:4>DO21
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:6>Canada
+<time_off:4>0312
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<my_city:9>SAN MATEO
+<eor>
+
+<time_on:4>0313
+<qsl_sent:1>N
+<lon:11>W114 11.328
+<lat:11>N051 03.048
+<app_qrzlog_logid:10>1462437107
+<name:18>Kirby Greg Nesbitt
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<email:14>ve6iv@myrac.ca
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>AB
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<call:5>VE6IV
+<distance:4>1632
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:7>CALGARY
+<country:6>Canada
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<time_off:4>0314
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<rst_sent:3>-15
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:6>DO21vb
+<mode:3>FT8
+<dxcc:1>1
+<eor>
+
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>0320
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>4
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<gridsquare:4>EN11
+<cont:2>NA
+<ituz:1>7
+<dxcc:3>291
+<mode:3>FT8
+<qsl_sent:1>N
+<time_on:4>0319
+<lat:11>N041 20.493
+<app_qrzlog_logid:10>1462437108
+<lon:11>W096 00.119
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:15>CLARK L COLLETT
+<rst_rcvd:3>-18
+<qrzcom_qso_download_status:1>Y
+<email:15>N9ARX@Yahoo.com
+<qrzcom_qso_upload_status:1>Y
+<cnty:10>NE,Douglas
+<state:2>NE
+<freq:7>14.0913
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>2286
+<call:5>N9ARX
+<qth:5>OMAHA
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<eor>
+
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>EN11
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>7
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<freq_rx:7>14.0913
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0325
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<distance:4>2286
+<call:5>N9ARX
+<band_rx:3>20m
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:5>OMAHA
+<lon:11>W096 00.119
+<app_qrzlog_logid:10>1462437109
+<lat:11>N041 20.493
+<qsl_sent:1>N
+<time_on:4>0324
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<my_cq_zone:1>3
+<name:15>CLARK L COLLETT
+<my_country:13>United States
+<email:15>N9ARX@Yahoo.com
+<freq:7>14.0913
+<state:2>NE
+<cnty:10>NE,Douglas
+<qrzcom_qso_upload_status:1>Y
+<eor>
+
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EL96
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>0328
+<freq_rx:7>14.0913
+<cqz:1>5
+<my_state:2>CA
+<qsl_rcvd:1>N
+<my_city:9>SAN MATEO
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:10>Fort Myers
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>3958
+<call:5>W4SPF
+<band_rx:3>20m
+<my_cq_zone:1>3
+<name:30>Shell Point Amateur Radio Club
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<qsl_sent:1>N
+<time_on:4>0327
+<lon:11>W081 59.195
+<lat:11>N026 30.365
+<app_qrzlog_logid:10>1462437110
+<qrzcom_qso_upload_status:1>Y
+<state:2>FL
+<freq:7>14.0913
+<cnty:6>FL,Lee
+<eor>
+
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<email:18>anthony@ve2hew.com
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:16>Anthony Di Iorio
+<rst_rcvd:3>-18
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0339
+<app_qrzlog_logid:10>1462437111
+<lat:11>N045 35.482
+<lon:11>W073 36.293
+<my_itu_zone:1>6
+<qth:8>Montreal
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>4082
+<call:6>VE2HEW
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<time_off:4>0340
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>5
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:6>Canada
+<ituz:1>2
+<dxcc:1>1
+<mode:3>FT8
+<gridsquare:4>FN35
+<cont:2>NA
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<eor>
+
+<qrzcom_qso_upload_status:1>Y
+<cnty:15>VA,Norfolk City
+<freq:7>14.0913
+<state:2>VA
+<email:21>odunova2004@gmail.com
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:17>Timothy L Walters
+<rst_rcvd:3>-18
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0343
+<app_qrzlog_logid:10>1462437112
+<lat:11>N036 56.450
+<lon:11>W076 16.435
+<qth:7>Norfolk
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>4031
+<call:6>KO4ENO
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<time_off:4>0344
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>5
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>FM16
+<cont:2>NA
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<eor>
+
+<qsl_sent:1>N
+<time_on:4>0346
+<lon:11>W093 22.650
+<lat:11>N045 22.273
+<app_qrzlog_logid:10>1462437113
+<my_cq_zone:1>3
+<name:19>Robert C Montgomery
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>MN
+<cnty:8>MN,Anoka
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>2544
+<call:5>K0ERR
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<qth:9>Oak Grove
+<my_itu_zone:1>6
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<time_off:4>0347
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>EN35
+<mode:3>FT8
+<dxcc:3>291
+<eor>
+
+<freq:7>14.0913
+<state:2>MD
+<cnty:13>MD,Montgomery
+<qrzcom_qso_upload_status:1>Y
+<email:13>N1EK@ARRL.NET
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<my_cq_zone:1>3
+<name:14>EDWARD H KERNS
+<qsl_via:4>LOTW
+<my_country:13>United States
+<lon:11>W077 08.500
+<lat:11>N039 12.951
+<app_qrzlog_logid:10>1462437114
+<qsl_sent:1>N
+<time_on:4>0357
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:12>Laytonsville
+<distance:4>3898
+<call:4>N1EK
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<freq_rx:7>14.0913
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>0358
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>FM19
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<eor>
+
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>FM19
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>0359
+<freq_rx:7>14.0913
+<cqz:1>5
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<qso_date_off:8>20260607
+<qth:8>DAMASCUS
+<my_itu_zone:1>6
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>3888
+<call:4>K3MM
+<band_rx:3>20m
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>MD
+<cnty:13>MD,Montgomery
+<email:16>k3mm@verizon.net
+<my_cq_zone:1>3
+<name:15>TYLER G STEWART
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<qsl_sent:1>N
+<time_on:4>0358
+<lon:11>W077 13.566
+<lat:11>N039 19.344
+<app_qrzlog_logid:10>1462437115
+<eor>
+
+<my_cq_zone:1>3
+<name:12>BRIAN A RUIZ
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<qsl_sent:1>N
+<time_on:4>0359
+<lon:11>W098 13.122
+<lat:11>N026 11.812
+<app_qrzlog_logid:10>1462437116
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>TX
+<cnty:10>TX,Hidalgo
+<email:16>rb1388@yahoo.com
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:7>MCALLEN
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>2587
+<call:6>KJ5JPA
+<band_rx:3>20m
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<time_off:4>0400
+<freq_rx:7>14.0913
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:1>7
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EL06
+<eor>
+
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<call:4>N9KM
+<distance:4>3126
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:12>Indianapolis
+<time_on:4>0401
+<qsl_sent:1>N
+<lon:11>W086 07.600
+<app_qrzlog_logid:10>1462437117
+<lat:11>N039 53.700
+<qsl_via:17>LOTW, QRZ, Direct
+<name:14>Dustin D Brann
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<email:15>Dustin@N9KM.net
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>IN
+<cnty:9>IN,Marion
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>EM69
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>0402
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<eor>
+
+<qrzcom_qso_upload_status:1>Y
+<cnty:8>IL,Adams
+<freq:7>14.0913
+<state:2>IL
+<my_country:13>United States
+<name:17>Michael J Mc Cabe
+<my_cq_zone:1>3
+<rst_rcvd:3>-18
+<qrzcom_qso_download_status:1>Y
+<time_on:4>0404
+<qsl_sent:1>N
+<lat:11>N039 54.378
+<app_qrzlog_logid:10>1462437118
+<lon:11>W091 22.920
+<my_itu_zone:1>6
+<qth:6>Quincy
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<band_rx:3>20m
+<call:4>N9QY
+<distance:4>2680
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<time_off:4>0405
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>14.0913
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<ituz:1>7
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM49
+<cont:2>NA
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<eor>
+
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>FM19
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<freq_rx:7>14.0913
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0415
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<qso_date_off:8>20260607
+<qth:8>Bethesda
+<my_itu_zone:1>6
+<call:4>N3QE
+<distance:4>3902
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<state:2>MD
+<freq:7>14.0913
+<cnty:13>MD,Montgomery
+<qrzcom_qso_upload_status:1>Y
+<email:17>tshoppa@gmail.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<name:16>Timothy D Shoppa
+<qsl_via:41>LOTW, Clublog OQRS, Bureau, Direct w SASE
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W077 08.916
+<app_qrzlog_logid:10>1462437119
+<lat:11>N039 00.430
+<time_on:4>0414
+<qsl_sent:1>N
+<eor>
+
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<gridsquare:4>EM13
+<cont:2>NA
+<ituz:1>7
+<dxcc:3>291
+<mode:3>FT8
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<time_off:4>0420
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0913
+<cqz:1>4
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>2375
+<call:4>W5MT
+<qth:6>MURPHY
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<qsl_sent:1>N
+<time_on:4>0419
+<app_qrzlog_logid:10>1462437120
+<lat:11>N033 01.778
+<lon:11>W096 36.829
+<my_country:13>United States
+<my_cq_zone:1>3
+<qsl_via:13>LOTW & DIRECT
+<name:16>MATTHEW O THOMAS
+<rst_rcvd:3>-18
+<qrzcom_qso_download_status:1>Y
+<email:16>W5MT@verizon.net
+<qrzcom_qso_upload_status:1>Y
+<cnty:9>TX,Collin
+<state:2>TX
+<freq:7>14.0913
+<eor>
+
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<call:5>N9ATD
+<distance:4>2958
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<qth:9>Milwaukee
+<my_itu_zone:1>6
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<email:14>N9ATD@ARRL.NET
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>WI
+<cnty:12>WI,Milwaukee
+<time_on:4>0426
+<qsl_sent:1>N
+<lon:11>W087 53.354
+<app_qrzlog_logid:10>1462437121
+<lat:11>N042 59.752
+<qsl_via:53>LOTW updated daily & Card 100% with SAE, QRZ, Clublog
+<name:14>DANIEL KALISTA
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-18
+<cont:2>NA
+<gridsquare:4>EN62
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>0428
+<cqz:1>4
+<freq_rx:7>14.0913
+<my_state:2>CA
+<qsl_rcvd:1>N
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<eor>
+
+<ituz:1>6
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>CM97
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<time_off:4>0433
+<freq_rx:7>14.0913
+<cqz:1>3
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qso_date_off:8>20260607
+<qth:13>San Francisco
+<my_itu_zone:1>6
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:2>29
+<call:5>K6UFO
+<band_rx:3>20m
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0913
+<state:2>CA
+<cnty:16>CA,San Francisco
+<email:14>k6ufo@arrl.net
+<my_cq_zone:1>3
+<name:12>Mark A Aaker
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+04
+<qsl_sent:1>N
+<time_on:4>0432
+<lon:11>W122 30.267
+<app_qrzlog_logid:10>1462437122
+<lat:11>N037 44.169
+<eor>
+
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-01
+<my_cq_zone:1>3
+<qsl_via:28>LOTW, Buro, Direct with SASE
+<name:37>DELAWARE VALLEY RADIO ASSOCIATION INC
+<my_country:13>United States
+<lon:11>W074 49.610
+<lat:11>N040 16.610
+<app_qrzlog_logid:10>1462437123
+<qsl_sent:1>N
+<time_on:4>0440
+<freq:7>14.0913
+<state:2>NJ
+<cnty:9>NJ,Mercer
+<qrzcom_qso_upload_status:1>Y
+<email:16>station@w2zq.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:12>West Trenton
+<distance:4>4068
+<call:4>W2ZQ
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<freq_rx:7>14.0913
+<cqz:1>5
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0441
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<cont:2>NA
+<gridsquare:4>FN20
+<eor>
+
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>EU
+<gridsquare:4>JO57
+<mode:3>FT8
+<dxcc:3>221
+<ituz:2>18
+<country:7>Denmark
+<app_qrzlog_qsldate:8>20260607
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<freq_rx:7>14.0913
+<cqz:2>14
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>0546
+<station_callsign:5>N6IMY
+<band:3>20m
+<iota:6>EU-171
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<distance:4>8571
+<call:6>5P1KZX
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<qth:13>Frederikshavn
+<my_itu_zone:1>6
+<lon:11>E010 30.869
+<app_qrzlog_logid:10>1462437124
+<lat:11>N057 26.456
+<qsl_sent:1>N
+<time_on:4>0545
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-01
+<my_cq_zone:1>3
+<qsl_via:35>Burea, Direct , LOTW, EQSL.CC, OQRS
+<name:24>Michael Flensted Moeller
+<my_country:13>United States
+<email:23>5p1kzx@REMOVE.gmail.com
+<freq:7>14.0913
+<qrzcom_qso_upload_status:1>Y
+<eor>
+
+<country:5>Japan
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>0624
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:2>25
+<freq_rx:7>14.0911
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<gridsquare:4>PM95
+<cont:2>AS
+<ituz:2>45
+<dxcc:3>339
+<mode:3>FT8
+<time_on:4>0623
+<qsl_sent:1>N
+<lat:11>N032 18.750
+<app_qrzlog_logid:10>1462437125
+<lon:11>E132 37.500
+<my_country:13>United States
+<name:15>MITSUO WATANABE
+<my_cq_zone:1>3
+<rst_rcvd:3>-01
+<qrzcom_qso_download_status:1>Y
+<email:20>xcw@fa2.so-net.ne.jp
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0911
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<band_rx:3>20m
+<call:6>JM1XCW
+<distance:4>9041
+<qth:27>IRUMA-GUN, SAITAMA 350-0403
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<eor>
+
+<qso_date_off:8>20260607
+<qth:8>Woodside
+<my_itu_zone:1>6
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:2>13
+<call:4>K6TU
+<band_rx:3>20m
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0911
+<state:2>CA
+<cnty:12>CA,San Mateo
+<email:12>stu@k6tu.net
+<my_cq_zone:1>3
+<name:17>STUART G PHILLIPS
+<qsl_via:9>LOTW ONLY
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-01
+<qsl_sent:1>N
+<time_on:4>0628
+<lon:11>W122 14.989
+<lat:11>N037 25.197
+<app_qrzlog_logid:10>1462437126
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>CM87
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>0629
+<freq_rx:7>14.0911
+<my_state:2>CA
+<qsl_rcvd:1>N
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<eor>
+
+<band_rx:3>20m
+<call:6>JH7QXJ
+<distance:4>8083
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_itu_zone:1>6
+<qth:8>YAMAGATA
+<qso_date_off:8>20260607
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<iota:6>AS-007
+<app_qrzlog_status:1>N
+<email:13>jh7qxj@qxj.jp
+<freq:7>14.0911
+<qrzcom_qso_upload_status:1>Y
+<app_qrzlog_logid:10>1462437127
+<lat:11>N038 20.182
+<lon:11>E140 17.318
+<time_on:4>0639
+<qsl_sent:1>N
+<rst_rcvd:3>-01
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:12>SATO KOUETSU
+<my_cq_zone:1>3
+<gridsquare:4>QM08
+<cont:2>AS
+<dxcc:3>339
+<mode:3>FT8
+<ituz:2>45
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:2>25
+<freq_rx:7>14.0911
+<time_off:4>0640
+<country:5>Japan
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<eor>
+
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>1262
+<call:5>NA7TB
+<my_itu_zone:1>6
+<qth:10>SCOTTSDALE
+<qso_date_off:8>20260607
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<email:18>ars.ky7m@gmail.com
+<qrzcom_qso_upload_status:1>Y
+<cnty:9>AZ,Graham
+<state:2>AZ
+<freq:7>14.0911
+<qsl_sent:1>N
+<time_on:4>0700
+<lat:11>N032 43.088
+<app_qrzlog_logid:10>1462437128
+<lon:11>W109 41.571
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:24>Top Band Club Of Arizona
+<qsl_via:12>LOTW, Direct
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<gridsquare:4>DM52
+<cont:2>NA
+<ituz:1>7
+<dxcc:3>291
+<mode:3>FT8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>0701
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>14.0911
+<cqz:1>3
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<eor>
+
+<my_itu_zone:1>6
+<qth:6>SALLEY
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>3700
+<call:4>KA2G
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:8>SC,Aiken
+<state:2>SC
+<freq:7>14.0911
+<email:13>ka2g@ka2g.com
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:14>HERSCHEL JONES
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>0817
+<app_qrzlog_logid:10>1462437129
+<lat:11>N033 40.255
+<lon:11>W081 18.317
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM93
+<cont:2>NA
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<time_off:4>0818
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>14.0911
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<eor>
+
+<my_city:9>SAN MATEO
+<time_off:4>0823
+<freq_rx:7>14.0911
+<cqz:2>31
+<my_state:2>CA
+<qsl_rcvd:1>N
+<country:6>Hawaii
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<cont:2>OC
+<gridsquare:4>BK29
+<ituz:2>61
+<mode:3>FT8
+<dxcc:3>110
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<email:15>KH6RDO@arrl.net
+<qrzcom_qso_upload_status:1>Y
+<state:2>HI
+<freq:7>14.0911
+<qsl_sent:1>N
+<time_on:4>0822
+<lon:11>W155 06.320
+<lat:11>N019 49.957
+<app_qrzlog_logid:10>1462437130
+<my_cq_zone:1>3
+<name:15>Darrell H Asuka
+<qsl_via:61>Lotw, eQSL, or Mail to: 2181-A Kaumana Dr, Hilo, Hawaii 96720
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>3729
+<call:6>KH6RDO
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<qth:8>Pepeekeo
+<my_itu_zone:1>6
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<iota:6>OC-019
+<eor>
+
+<email:22>willard@windstream.net
+<cnty:8>GA,Banks
+<freq:7>14.0911
+<state:2>GA
+<qrzcom_qso_upload_status:1>Y
+<lat:11>N034 20.097
+<app_qrzlog_logid:10>1462437131
+<lon:11>W083 30.266
+<qsl_sent:1>N
+<time_on:4>1400
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:15>WILLARD AUSBURN
+<band_rx:3>20m
+<distance:4>3484
+<call:5>W4DGA
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<qth:5>Homer
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0911
+<cqz:1>5
+<time_off:4>1401
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<gridsquare:4>EM84
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<eor>
+
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<freq_rx:7>14.0911
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1428
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EN80
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<my_cq_zone:1>3
+<qsl_via:12>Direct, LoTW
+<name:13>Larry J Cardo
+<my_country:13>United States
+<lon:11>W083 05.671
+<lat:11>N040 12.093
+<app_qrzlog_logid:10>1462437132
+<qsl_sent:1>N
+<time_on:4>1427
+<state:2>OH
+<freq:7>14.0911
+<cnty:11>OH,Delaware
+<qrzcom_qso_upload_status:1>Y
+<email:20>LarryCardo@gmail.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260607
+<qth:6>Powell
+<my_itu_zone:1>6
+<distance:4>3377
+<call:5>W8SEE
+<band_rx:3>20m
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<eor>
+
+<cnty:7>IL,Kane
+<freq:7>14.0911
+<state:2>IL
+<qrzcom_qso_upload_status:1>Y
+<email:15>kc9eoq@arrl.net
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<qsl_via:30>DIRECT, LOTW OR VIA THE BUREAU
+<name:13>Dean P Holste
+<my_cq_zone:1>3
+<lat:11>N041 46.355
+<app_qrzlog_logid:10>1462437133
+<lon:11>W088 21.910
+<time_on:4>1457
+<qsl_sent:1>N
+<qth:6>AURORA
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<band_rx:3>20m
+<call:6>KC9EOQ
+<distance:4>2922
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>14.0911
+<time_off:4>1458
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<dxcc:3>291
+<mode:3>FT8
+<ituz:1>8
+<gridsquare:4>EN51
+<cont:2>NA
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<eor>
+
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<time_off:4>1501
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0911
+<cqz:1>4
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EN90
+<cont:2>NA
+<my_country:13>United States
+<my_cq_zone:1>3
+<qsl_via:13>LotW, QRZ.COM
+<name:18>RANDALL A THOMPSON
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>1500
+<app_qrzlog_logid:10>1462437134
+<lat:11>N040 02.597
+<lon:11>W081 02.634
+<qrzcom_qso_upload_status:1>Y
+<cnty:10>OH,Belmont
+<freq:7>14.0911
+<state:2>OH
+<email:16>k5zd@outlook.com
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<my_itu_zone:1>6
+<qth:7>BELMONT
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>3553
+<call:4>K5ZD
+<eor>
+
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<gridsquare:4>OI71
+<cont:2>OC
+<dxcc:3>327
+<mode:3>FT8
+<ituz:2>54
+<app_qrzlog_qsldate:8>20260608
+<country:9>Indonesia
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0911
+<cqz:2>28
+<time_off:4>1510
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<iota:6>OC-022
+<app_qrzlog_status:1>C
+<band_rx:3>20m
+<distance:5>13391
+<call:6>YE9BJM
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<my_itu_zone:1>6
+<qth:25>Tejakula, Buleleng, Bali,
+<qso_date_off:8>20260607
+<app_qrzlog_logid:10>1462437135
+<lat:11>S008 06.704
+<lon:11>E115 20.311
+<qsl_sent:1>N
+<time_on:4>1509
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:18>Michael B. Jeffrey
+<email:18>mike0198@gmail.com
+<freq:7>14.0911
+<qrzcom_qso_upload_status:1>Y
+<eor>
+
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<name:14>GREG A NAZIMEK
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W105 23.599
+<lat:11>N039 54.908
+<app_qrzlog_logid:10>1462437136
+<time_on:4>1539
+<qsl_sent:1>N
+<state:2>CO
+<freq:7>14.0911
+<cnty:10>CO,Boulder
+<qrzcom_qso_upload_status:1>Y
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260607
+<qth:6>GOLDEN
+<my_itu_zone:1>6
+<call:5>N0ZTO
+<distance:4>1486
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<freq_rx:7>14.0911
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1540
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>DM79
+<eor>
+
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:6>GOLDEN
+<distance:4>1486
+<call:5>N0ZTO
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<my_cq_zone:1>3
+<name:14>GREG A NAZIMEK
+<my_country:13>United States
+<lon:11>W105 23.599
+<lat:11>N039 54.908
+<app_qrzlog_logid:10>1462437137
+<qsl_sent:1>N
+<time_on:4>1541
+<state:2>CO
+<freq:7>14.0911
+<cnty:10>CO,Boulder
+<qrzcom_qso_upload_status:1>Y
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>DM79
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<freq_rx:7>14.0911
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1541
+<my_city:9>SAN MATEO
+<eor>
+
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:3>971
+<call:4>W7CT
+<my_itu_zone:1>6
+<qth:6>LAYTON
+<qso_date_off:8>20260607
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<email:13>w7ct@arrl.net
+<qrzcom_qso_upload_status:1>Y
+<cnty:8>UT,Davis
+<freq:7>14.0911
+<state:2>UT
+<qsl_sent:1>N
+<time_on:4>1604
+<app_qrzlog_logid:10>1462437138
+<lat:11>N041 04.477
+<lon:11>W111 56.658
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:20>JAMES B LAWRENCE, JR
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<gridsquare:4>DN41
+<cont:2>NA
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>1605
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0911
+<cqz:1>3
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<eor>
+
+<qth:10>MIDDLETOWN
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<band_rx:3>20m
+<call:4>W8EH
+<distance:4>3281
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:9>OH,Butler
+<freq:7>14.0911
+<state:2>OH
+<email:17>w8eh+qrz@arrl.net
+<my_country:13>United States
+<name:19>ERNEST W HOWARD, JR
+<my_cq_zone:1>3
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<time_on:4>1606
+<qsl_sent:1>N
+<lat:11>N039 30.434
+<app_qrzlog_logid:10>1462437139
+<lon:11>W084 21.987
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EM79
+<cont:2>NA
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<time_off:4>1607
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0911
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<eor>
+
+<state:2>MT
+<freq:7>14.0901
+<cnty:11>MT,Missoula
+<qrzcom_qso_upload_status:1>Y
+<email:23>davidpeyton@hotmail.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<my_cq_zone:1>3
+<name:14>DAVID A PEYTON
+<my_country:13>United States
+<lon:11>W113 42.415
+<app_qrzlog_logid:10>1462437140
+<lat:11>N046 46.679
+<qsl_sent:1>N
+<time_on:4>1614
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:7>CLINTON
+<distance:4>1245
+<call:6>KI7LPT
+<band_rx:3>20m
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<freq_rx:7>14.0901
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1615
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>6
+<cont:2>NA
+<gridsquare:6>DN36ds
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<rst_sent:3>-15
+<eor>
+
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<time_off:4>1629
+<freq_rx:7>14.0911
+<cqz:1>4
+<my_state:2>CA
+<qsl_rcvd:1>N
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EN55
+<my_cq_zone:1>3
+<name:9>Nate Reik
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<qsl_sent:1>N
+<time_on:4>1628
+<lon:11>W088 09.941
+<app_qrzlog_logid:10>1462437141
+<lat:11>N045 12.005
+<qrzcom_qso_upload_status:1>Y
+<state:2>WI
+<freq:7>14.0911
+<cnty:12>WI,Marinette
+<email:18>natereik@gmail.com
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:7>Crivitz
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>2946
+<call:5>N8BTR
+<band_rx:3>20m
+<eor>
+
+<cont:2>NA
+<gridsquare:4>CM87
+<mode:3>FT8
+<dxcc:3>291
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<freq_rx:7>50.3141
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1725
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<call:5>W6EFI
+<distance:2>19
+<band_rx:2>6m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<qth:9>Palo Alto
+<my_itu_zone:1>6
+<station_callsign:5>N6IMY
+<band:2>6m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<email:15>w6efi@proton.me
+<state:2>CA
+<freq:7>50.3141
+<cnty:14>CA,Santa Clara
+<qrzcom_qso_upload_status:1>Y
+<lon:11>W122 07.496
+<app_qrzlog_logid:10>1462437142
+<lat:11>N037 25.092
+<time_on:4>1724
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>+02
+<qsl_via:60>LOTW. QSL cards welcome, will send one back. No SASE needed.
+<name:20>Constance Stillinger
+<my_cq_zone:1>3
+<my_country:13>United States
+<eor>
+
+<email:17>k7vay@outlook.com
+<qrzcom_qso_upload_status:1>Y
+<cnty:7>AZ,Pima
+<freq:7>50.3141
+<state:2>AZ
+<qsl_sent:1>N
+<time_on:4>1726
+<app_qrzlog_logid:10>1462437143
+<lat:11>N032 06.375
+<lon:11>W110 47.286
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:13>DENNIS P PUGH
+<rst_rcvd:3>+02
+<qrzcom_qso_download_status:1>Y
+<lotw_qslsdate:8>20260608
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<my_cnty:12>CA,San Mateo
+<band_rx:2>6m
+<distance:4>1209
+<call:5>K7VAY
+<qth:6>TUCSON
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<band:2>6m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<my_city:9>SAN MATEO
+<time_off:4>1727
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>50.3141
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<gridsquare:4>DM42
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<eor>
+
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>1731
+<freq_rx:7>50.3141
+<cqz:1>3
+<qsl_rcvd:1>N
+<my_state:2>CA
+<rst_sent:3>-17
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:6>DM41un
+<ituz:1>6
+<mode:3>FT8
+<dxcc:3>291
+<qsl_sent:1>N
+<time_on:4>1730
+<lon:11>W110 16.678
+<lat:11>N031 32.886
+<app_qrzlog_logid:10>1462437144
+<my_cq_zone:1>3
+<name:16>JEFFREY R THOMAS
+<qsl_via:36>DIRECT, LOTW, BUREAU, NO EQSL PLEASE
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-15
+<email:13>k2ak@k2ak.net
+<qrzcom_qso_upload_status:1>Y
+<state:2>AZ
+<freq:7>50.3141
+<cnty:10>AZ,Cochise
+<band:2>6m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>1284
+<call:4>K2AK
+<band_rx:2>6m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:12>SIERRA VISTA
+<eor>
+
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<time_off:4>1756
+<freq_rx:7>14.0811
+<cqz:1>3
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<ituz:1>6
+<mode:3>FT4
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>DM04
+<my_cq_zone:1>3
+<name:14>MICHAEL B BASS
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<qsl_sent:1>N
+<time_on:4>1756
+<lon:11>W118 53.490
+<app_qrzlog_logid:10>1462437145
+<lat:11>N034 12.094
+<qrzcom_qso_upload_status:1>Y
+<state:2>CA
+<freq:7>14.0811
+<cnty:10>CA,Ventura
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:13>THOUSAND OAKS
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:3>480
+<call:5>N7WLC
+<band_rx:3>20m
+<eor>
+
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<gridsquare:4>DM13
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT4
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<time_off:4>1757
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0811
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<band_rx:3>20m
+<call:4>NC6V
+<distance:3>589
+<my_itu_zone:1>6
+<qth:5>Norco
+<qso_date_off:8>20260607
+<time_on:4>1756
+<qsl_sent:1>N
+<lat:11>N033 53.700
+<app_qrzlog_logid:10>1462437146
+<lon:11>W117 32.600
+<my_country:13>United States
+<name:14>Kevin R Seeger
+<my_cq_zone:1>3
+<qrzcom_qso_download_status:1>Y
+<email:25>hemivaliant@sbcglobal.net
+<qrzcom_qso_upload_status:1>Y
+<cnty:12>CA,Riverside
+<state:2>CA
+<freq:7>14.0811
+<eor>
+
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<distance:3>648
+<call:6>KO6GQH
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:9>Oceanside
+<lon:11>W117 19.526
+<app_qrzlog_logid:10>1462437147
+<lat:11>N033 19.944
+<qsl_sent:1>N
+<time_on:4>1758
+<qrzcom_qso_download_status:1>Y
+<my_cq_zone:1>3
+<name:11>Chris Weber
+<my_country:13>United States
+<freq:7>14.0811
+<state:2>CA
+<cnty:12>CA,San Diego
+<qrzcom_qso_upload_status:1>Y
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>DM13
+<mode:3>FT4
+<dxcc:3>291
+<ituz:1>6
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<freq_rx:7>14.0811
+<cqz:1>3
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1759
+<eor>
+
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>DM13
+<mode:3>FT4
+<dxcc:3>291
+<ituz:1>6
+<app_qrzlog_qsldate:8>20260607
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<my_city:9>SAN MATEO
+<cqz:1>3
+<freq_rx:7>14.0811
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>1759
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<call:6>KO6GQH
+<distance:3>648
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<qth:9>Oceanside
+<my_itu_zone:1>6
+<lon:11>W117 19.526
+<lat:11>N033 19.944
+<app_qrzlog_logid:10>1462437148
+<time_on:4>1759
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<name:11>Chris Weber
+<my_cq_zone:1>3
+<my_country:13>United States
+<freq:7>14.0811
+<state:2>CA
+<cnty:12>CA,San Diego
+<qrzcom_qso_upload_status:1>Y
+<eor>
+
+<email:18>KG7MAV@outlook.com
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0811
+<state:2>OR
+<cnty:10>OR,Yamhill
+<time_on:4>1806
+<qsl_sent:1>N
+<lon:11>W122 57.480
+<app_qrzlog_logid:10>1462437149
+<lat:11>N045 18.750
+<name:15>Brett W Hoffman
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<call:6>KG7MAV
+<distance:3>865
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<qth:7>Newberg
+<my_itu_zone:1>6
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<my_city:9>SAN MATEO
+<time_off:4>1807
+<cqz:1>7
+<freq_rx:7>14.0811
+<qsl_rcvd:1>N
+<my_state:2>CA
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<cont:2>NA
+<gridsquare:4>CN85
+<ituz:1>2
+<mode:3>FT4
+<dxcc:3>291
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<eor>
+
+<cont:2>NA
+<gridsquare:4>DM48
+<ituz:1>6
+<mode:3>FT4
+<dxcc:3>291
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>1817
+<freq_rx:7>14.0811
+<cqz:1>3
+<qsl_rcvd:1>N
+<my_state:2>CA
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:3>959
+<call:6>KO4YIN
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:37>POTA US-4396 Fishlake National Forest
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>C
+<my_gridsquare:6>CM87UN
+<email:20>lfeister24@gmail.com
+<qrzcom_qso_upload_status:1>Y
+<state:2>UT
+<freq:7>14.0811
+<cnty:8>UT,Wayne
+<qsl_sent:1>N
+<time_on:4>1816
+<lon:11>W111 22.500
+<app_qrzlog_logid:10>1462437150
+<lat:11>N038 18.750
+<my_cq_zone:1>3
+<qsl_via:62>No paper please, we are full time RVers. QRZ & LOTW preferred.
+<name:14>Lori J Feister
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-09
+<eor>
+
+<my_city:9>SAN MATEO
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>14.0911
+<time_off:4>1837
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<gridsquare:4>DM03
+<cont:2>NA
+<dxcc:3>291
+<mode:3>FT8
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<cnty:14>CA,Los Angeles
+<state:2>CA
+<freq:7>14.0911
+<qrzcom_qso_upload_status:1>Y
+<lat:11>N033 44.884
+<app_qrzlog_logid:10>1462437151
+<lon:11>W118 19.280
+<qsl_sent:1>N
+<time_on:4>1836
+<rst_rcvd:3>-09
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:12>DARRYL Y SUE
+<band_rx:3>20m
+<distance:3>553
+<call:5>KJ6UD
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<qth:19>RANCHO PALOS VERDES
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<eor>
+
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>7
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>EN35
+<cont:2>NA
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>1911
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>4
+<freq_rx:7>14.0911
+<my_city:9>SAN MATEO
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<my_itu_zone:1>6
+<qth:7>Andover
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<band_rx:3>20m
+<call:6>KA8HDE
+<distance:4>2543
+<my_country:13>United States
+<name:16>Charles J Stroud
+<qsl_via:20>DIRECT, LOTW, BUREAU
+<my_cq_zone:1>3
+<rst_rcvd:3>-09
+<qrzcom_qso_download_status:1>Y
+<time_on:4>1910
+<qsl_sent:1>N
+<app_qrzlog_logid:10>1462437152
+<lat:11>N045 13.870
+<lon:11>W093 21.716
+<qrzcom_qso_upload_status:1>Y
+<cnty:8>MN,Anoka
+<freq:7>14.0911
+<state:2>MN
+<eor>
+
+<time_on:4>1920
+<qsl_sent:1>N
+<lon:11>W087 02.520
+<lat:11>N041 33.750
+<app_qrzlog_logid:10>1462437153
+<name:16>BRIAN D HAMERSKI
+<qsl_via:13>LOTW; DIRECT;
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-09
+<email:14>kf6hi@arrl.net
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0911
+<state:2>IN
+<cnty:9>IN,Porter
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<my_cnty:12>CA,San Mateo
+<qso_date:8>20260607
+<qrzcom_qso_upload_date:8>20260608
+<lotw_qslsdate:8>20260608
+<call:5>KF6HI
+<distance:4>3032
+<band_rx:3>20m
+<qso_date_off:8>20260607
+<qth:10>Valparaiso
+<my_itu_zone:1>6
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<time_off:4>1921
+<cqz:1>4
+<freq_rx:7>14.0911
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<cont:2>NA
+<gridsquare:4>EN61
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<eor>
+
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>DN17
+<cont:2>NA
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<time_off:4>1955
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>3
+<freq_rx:7>14.0911
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<qth:10>POST FALLS
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<band_rx:3>20m
+<call:5>N7UVH
+<distance:4>1214
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:11>ID,Kootenai
+<state:2>ID
+<freq:7>14.0911
+<email:15>n7uvh@yahoo.com
+<my_country:13>United States
+<name:16>PATRICK G Murphy
+<my_cq_zone:1>3
+<rst_rcvd:3>-09
+<qrzcom_qso_download_status:1>Y
+<time_on:4>1954
+<qsl_sent:1>N
+<app_qrzlog_logid:10>1462437154
+<lat:11>N047 43.587
+<lon:11>W116 53.321
+<eor>
+
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<cont:2>NA
+<gridsquare:4>EM69
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<freq_rx:7>14.0911
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2014
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qso_date_off:8>20260607
+<qth:8>Shelburn
+<my_itu_zone:1>6
+<distance:4>3039
+<call:4>KT9L
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<state:2>IN
+<freq:7>14.0911
+<cnty:11>IN,Sullivan
+<qrzcom_qso_upload_status:1>Y
+<email:17>kt9l@frontier.com
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-09
+<my_cq_zone:1>3
+<qsl_via:11>LoTW , eQSL
+<name:13>Larry M Drake
+<my_country:13>United States
+<lon:11>W087 16.298
+<app_qrzlog_logid:10>1462437155
+<lat:11>N039 10.360
+<qsl_sent:1>N
+<time_on:4>2013
+<eor>
+
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<app_qrzlog_qsldate:8>20260607
+<freq_rx:7>14.0911
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2036
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<cont:2>NA
+<gridsquare:4>EN91
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-09
+<my_cq_zone:1>3
+<name:17>JAMES C MC MORRAN
+<my_country:13>United States
+<lon:11>W080 52.929
+<app_qrzlog_logid:10>1462437156
+<lat:11>N041 17.807
+<qsl_sent:1>N
+<time_on:4>2035
+<freq:7>14.0911
+<state:2>OH
+<cnty:11>OH,Trumbull
+<qrzcom_qso_upload_status:1>Y
+<email:16>jmcmor@gmail.com
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>C
+<station_callsign:5>N6IMY
+<band:3>20m
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:6>WARREN
+<distance:4>3547
+<call:6>WB8SIG
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<eor>
+
+<my_cq_zone:1>3
+<name:17>MICHAEL C STANDON
+<qsl_via:33>LOTW, QRZ, DIRECT NO SASE NEEDED.
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-09
+<qsl_sent:1>N
+<time_on:4>2037
+<lon:11>W114 08.962
+<lat:11>N048 20.847
+<app_qrzlog_logid:10>1462437157
+<qrzcom_qso_upload_status:1>Y
+<state:2>MT
+<freq:7>14.0911
+<cnty:11>MT,Flathead
+<email:18>sro140mt@gmail.com
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:14>COLUMBIA FALLS
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>1369
+<call:5>N7PMS
+<band_rx:3>20m
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>2039
+<freq_rx:7>14.0911
+<cqz:1>4
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>6
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>DN28
+<eor>
+
+<qsl_via:39>ARRL Log Book of the World or SASE ONLY
+<name:16>MICHAEL D ALBERS
+<my_cq_zone:1>3
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-04
+<time_on:4>2120
+<qsl_sent:1>N
+<lon:11>W101 02.719
+<app_qrzlog_logid:10>1462437158
+<lat:11>N039 23.385
+<qrzcom_qso_upload_status:1>Y
+<freq:7>14.0811
+<state:2>KS
+<cnty:9>KS,Thomas
+<email:13>k0fj@arrl.net
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qso_date_off:8>20260607
+<qth:5>COLBY
+<my_itu_zone:1>6
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<call:4>K0FJ
+<distance:4>1855
+<band_rx:3>20m
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<time_off:4>2120
+<cqz:1>4
+<freq_rx:7>14.0811
+<qsl_rcvd:1>N
+<my_state:2>CA
+<my_city:9>SAN MATEO
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<ituz:1>7
+<mode:3>FT4
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>DM99
+<eor>
+
+<dxcc:3>291
+<mode:3>FT4
+<gridsquare:4>DN70
+<cont:2>NA
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<time_off:4>2122
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>14.0811
+<my_city:9>SAN MATEO
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<country:13>United States
+<my_itu_zone:1>6
+<qth:4>WARD
+<qso_date_off:8>20260607
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<band_rx:3>20m
+<call:5>W0SJE
+<distance:4>1484
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<qrzcom_qso_upload_status:1>Y
+<cnty:10>CO,Boulder
+<state:2>CO
+<freq:7>14.0811
+<email:24>scottallenmars@gmail.com
+<my_country:13>United States
+<name:13>Scott L Allen
+<my_cq_zone:1>3
+<rst_rcvd:3>-04
+<qrzcom_qso_download_status:1>Y
+<time_on:4>2121
+<qsl_sent:1>N
+<app_qrzlog_logid:10>1462437159
+<lat:11>N040 07.340
+<lon:11>W105 26.227
+<eor>
+
+<cont:2>NA
+<gridsquare:4>EM94
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>8
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<freq_rx:7>14.0911
+<cqz:1>5
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2148
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<distance:4>3721
+<call:5>KD4RH
+<band_rx:3>20m
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<qth:5>ELGIN
+<my_itu_zone:1>6
+<station_callsign:5>N6IMY
+<band:3>20m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<email:20>garywbader@gmail.com
+<freq:7>14.0911
+<state:2>SC
+<cnty:11>SC,Richland
+<qrzcom_qso_upload_status:1>Y
+<lon:11>W080 51.787
+<lat:11>N034 10.573
+<app_qrzlog_logid:10>1462437160
+<qsl_sent:1>N
+<time_on:4>2147
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-04
+<my_cq_zone:1>3
+<name:12>GARY W BADER
+<qsl_via:21>LOTW/DIRECT-SASE/BURO
+<my_country:13>United States
+<eor>
+
+<qsl_sent:1>N
+<time_on:4>2150
+<lat:11>N034 10.573
+<app_qrzlog_logid:10>1462437161
+<lon:11>W080 51.787
+<my_country:13>United States
+<my_cq_zone:1>3
+<name:12>GARY W BADER
+<qsl_via:21>LOTW/DIRECT-SASE/BURO
+<rst_rcvd:3>-04
+<qrzcom_qso_download_status:1>Y
+<email:20>garywbader@gmail.com
+<qrzcom_qso_upload_status:1>Y
+<cnty:11>SC,Richland
+<freq:7>14.0911
+<state:2>SC
+<band:3>20m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<lotw_qslsdate:8>20260608
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<band_rx:3>20m
+<distance:4>3721
+<call:5>KD4RH
+<qth:5>ELGIN
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<my_city:9>SAN MATEO
+<time_off:4>2151
+<my_state:2>CA
+<qsl_rcvd:1>N
+<freq_rx:7>14.0911
+<cqz:1>5
+<rst_sent:3>-19
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<gridsquare:6>EM94ne
+<cont:2>NA
+<ituz:1>8
+<dxcc:3>291
+<mode:3>FT8
+<eor>
+
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>EN82
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<freq_rx:7>14.0911
+<qsl_rcvd:1>N
+<my_state:2>CA
+<time_off:4>2222
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<qso_date_off:8>20260607
+<qth:8>WESTLAND
+<my_itu_zone:1>6
+<call:4>N8TW
+<distance:4>3329
+<band_rx:3>20m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:3>20m
+<freq:7>14.0911
+<state:2>MI
+<cnty:8>MI,Wayne
+<qrzcom_qso_upload_status:1>Y
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-04
+<name:15>MATHEW E BRETON
+<my_cq_zone:1>3
+<my_country:13>United States
+<lon:11>W083 23.199
+<app_qrzlog_logid:10>1462437162
+<lat:11>N042 18.872
+<time_on:4>2221
+<qsl_sent:1>N
+<eor>
+
+<time_off:4>2253
+<freq_rx:7>14.0911
+<cqz:1>5
+<my_state:2>CA
+<qsl_rcvd:1>N
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<ituz:1>8
+<mode:3>FT8
+<dxcc:3>291
+<cont:2>NA
+<gridsquare:4>FN11
+<my_lat:11>N037 32.542
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<qrzcom_qso_upload_status:1>Y
+<state:2>PA
+<freq:7>14.0911
+<cnty:10>PA,Luzerne
+<email:16>wa2fgk@yahoo.com
+<my_cq_zone:1>3
+<name:21>Herbert G Krumich, Jr
+<my_country:13>United States
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-04
+<qsl_sent:1>N
+<time_on:4>2252
+<lon:11>W076 02.600
+<app_qrzlog_logid:10>1462437163
+<lat:11>N041 11.200
+<qso_date_off:8>20260607
+<qth:9>Nanticoke
+<my_itu_zone:1>6
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_cnty:12>CA,San Mateo
+<lotw_qslsdate:8>20260608
+<distance:4>3949
+<call:5>K2LNS
+<band_rx:3>20m
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<band:3>20m
+<station_callsign:5>N6IMY
+<eor>
+
+<email:12>wv6e@aol.com
+<freq:7>50.3141
+<state:2>CA
+<cnty:10>CA,Alameda
+<qrzcom_qso_upload_status:1>Y
+<lon:11>W122 17.427
+<lat:11>N037 51.593
+<app_qrzlog_logid:10>1462437164
+<time_on:4>2321
+<qsl_sent:1>N
+<qrzcom_qso_download_status:1>Y
+<rst_rcvd:3>-17
+<name:21>Togtokhin Tumurbaatar
+<qsl_via:34>DIRECT, BURO, OMISS, LOTW AND EQSL
+<my_cq_zone:1>3
+<my_country:13>United States
+<call:4>WV6E
+<distance:2>35
+<band_rx:2>6m
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<lotw_qslsdate:8>20260608
+<qso_date_off:8>20260607
+<my_itu_zone:1>6
+<qth:8>BERKELEY
+<station_callsign:5>N6IMY
+<band:2>6m
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<my_city:9>SAN MATEO
+<cqz:1>3
+<freq_rx:7>50.3141
+<my_state:2>CA
+<qsl_rcvd:1>N
+<time_off:4>2322
+<country:13>United States
+<my_lon:11>W122 16.805
+<lotw_qsl_sent:1>Y
+<cont:2>NA
+<gridsquare:4>CM87
+<mode:3>FT8
+<dxcc:3>291
+<ituz:1>5
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<my_lat:11>N037 32.542
+<eor>
+
+<gridsquare:4>CM87
+<cont:2>NA
+<ituz:1>6
+<dxcc:3>291
+<mode:3>FT8
+<my_name:12>MIKE KLEMENS
+<qrzcom_qso_download_date:8>20260608
+<my_lat:11>N037 32.542
+<my_city:9>SAN MATEO
+<time_off:4>2323
+<qsl_rcvd:1>N
+<my_state:2>CA
+<cqz:1>3
+<freq_rx:7>50.3141
+<country:13>United States
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<band_rx:2>6m
+<call:6>KH6JRB
+<distance:1>2
+<my_itu_zone:1>6
+<qth:9>SAN MATEO
+<qso_date_off:8>20260607
+<band:2>6m
+<station_callsign:5>N6IMY
+<app_qrzlog_status:1>N
+<my_gridsquare:6>CM87UN
+<qrzcom_qso_upload_status:1>Y
+<cnty:12>CA,San Mateo
+<freq:7>50.3141
+<state:2>CA
+<time_on:4>2322
+<qsl_sent:1>N
+<lat:11>N037 32.389
+<app_qrzlog_logid:10>1462437165
+<lon:11>W122 18.214
+<my_country:13>United States
+<name:13>GARY NAKAYAMA
+<my_cq_zone:1>3
+<rst_rcvd:3>-17
+<qrzcom_qso_download_status:1>Y
+<eor>
+
+<qth:4>GALT
+<my_itu_zone:1>6
+<qso_date_off:8>20260607
+<band_rx:2>6m
+<call:6>WA6OSX
+<distance:3>116
+<lotw_qslsdate:8>20260608
+<my_cnty:12>CA,San Mateo
+<qrzcom_qso_upload_date:8>20260608
+<qso_date:8>20260607
+<my_gridsquare:6>CM87UN
+<app_qrzlog_status:1>N
+<station_callsign:5>N6IMY
+<band:2>6m
+<cnty:13>CA,Sacramento
+<state:2>CA
+<freq:7>50.3141
+<qrzcom_qso_upload_status:1>Y
+<rst_rcvd:3>-17
+<qrzcom_qso_download_status:1>Y
+<my_country:13>United States
+<name:14>THOMAS P DALEY
+<my_cq_zone:1>3
+<app_qrzlog_logid:10>1462437166
+<lat:11>N038 15.721
+<lon:11>W121 18.602
+<time_on:4>2331
+<qsl_sent:1>N
+<dxcc:3>291
+<mode:3>FT8
+<gridsquare:4>CM98
+<cont:2>NA
+<my_lat:11>N037 32.542
+<qrzcom_qso_download_date:8>20260608
+<my_name:12>MIKE KLEMENS
+<qsl_rcvd:1>N
+<my_state:2>CA
+<freq_rx:7>50.3141
+<time_off:4>2332
+<my_city:9>SAN MATEO
+<lotw_qsl_sent:1>Y
+<my_lon:11>W122 16.805
+<country:13>United States
+<eor>
+
