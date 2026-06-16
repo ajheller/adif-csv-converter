@@ -107,3 +107,8 @@ turning CSV back into ADIF.
 python3 -m pip install -e ".[test]"
 pytest
 ```
+
+## License
+
+ADIF CSV Converter is licensed under the GNU General Public License v3.0 or
+later. See [LICENSE](LICENSE).

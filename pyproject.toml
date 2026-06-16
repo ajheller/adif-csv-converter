@@ -9,7 +9,10 @@ description = "Convert ham radio ADIF logs to and from spreadsheet-friendly CSV.
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "ADIF CSV Converter contributors" }]
-license = { text = "MIT" }
+license = { text = "GPL-3.0-or-later" }
+classifiers = [
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+]
 dependencies = []
 
 [project.optional-dependencies]
